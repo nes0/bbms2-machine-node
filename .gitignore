@@ -10,8 +10,29 @@ wheels/
 .venv
 
 # A reader's settings (Wi-Fi password, API key) and what the simulation keeps between runs
-data/
+firmware/data/
 
 # MicroPython firmware images (from micropython.org) and the backup of the board's original flash
+firmware/micropython/
 *.bin
 original-flash
+
+# Datasheets and third-party drawings: kept locally, not checked in (see hardware/reference/README.md).
+# A file worth keeping can still be added with `git add -f`.
+hardware/reference/*
+!hardware/reference/README.md
+
+# KiCad: backups, lock files, per-user view settings and caches
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+_autosave-*
+\#auto_saved_files\#
+fp-info-cache
+*.bak
+# KiCad: generated manufacturing files (Gerbers, drill, BOM, placement); made again from the board
+hardware/kicad/production/
+
+# OpenSCAD: rendered output, made again from the .scad sources
+hardware/openscad/out/

@@ -88,7 +88,7 @@ transformer can drive it. With 47 Ω, 30 A puts 2 V peak across the burden.
 
 ## Simulation results
 
-`uv run current_sensor/simulate.py` prints these and redraws the graphs. It takes about two minutes. The part
+`uv run hardware/current_sensor/simulate.py` prints these and redraws the graphs. It takes about two minutes. The part
 values are at the top of the script, in `Parts`.
 
 **Accuracy.** With ideal op-amps the readings are within 1% of the hand calculation from 2.5 A upwards. Over
@@ -163,7 +163,7 @@ watching this reader's own live reading, so it shifts the numbers more than it a
 
 ## Firmware
 
-In `data/config.json` (defaults in `app/config.py`):
+In the reader's `data/config.json` (defaults in [`firmware/app/config.py`](../../firmware/app/config.py)):
 
 | Setting | Default | |
 |---|---|---|

@@ -1,0 +1,44 @@
+(version 1)
+
+# Keep each condition on one line: KiCad silently ignores a rule whose condition string spans lines.
+#
+# NC = 'unconnected-(K1-Pad4)' is the relay's unused NC contact: no net of its own, but at the line's potential
+# while the relay is off, so it counts as mains here. (If K1 is renumbered, change the name.)
+
+# Mains to everything else (the 5 V side, the CT's secondary), copper pours included: the ground pour keeps
+# its distance by this rule. 6 mm is a placeholder for reinforced insulation
+# at 230 V: set it from the standard once that is chosen (hardware/README.md, "Still to decide"). Copper on
+# opposite sides of the board where they cross is separated by the board itself and isn't caught by this rule.
+# The relay's and the power supply's own pins are as their makers made them.
+(rule "Mains to low voltage"
+	(constraint clearance (min 6mm))
+	(condition "(A.NetClass == 'Mains' || A.NetName == 'unconnected-(K1-Pad4)') && B.NetClass != 'Mains' && B.NetName != 'unconnected-(K1-Pad4)' && !(A.memberOfFootprint('K1') && B.memberOfFootprint('K1')) && !(A.memberOfFootprint('PS1') && B.memberOfFootprint('PS1'))"))
+
+# Creepage, along the board's surface: round slots, not through them. The relay's COM pin sits between its coil
+# pins, 3.5 mm from them pad to pad, so a slot (the dam) is milled round COM; this checks the path round it.
+(rule "Mains creepage to low voltage"
+	(constraint creepage (min 6mm))
+	(condition "(A.NetClass == 'Mains' || A.NetName == 'unconnected-(K1-Pad4)') && B.NetClass != 'Mains' && B.NetName != 'unconnected-(K1-Pad4)' && !(A.memberOfFootprint('PS1') && B.memberOfFootprint('PS1'))"))
+
+(rule "Mains between nets"
+	(constraint clearance (min 2.5mm))
+	(condition "A.NetClass == 'Mains' && B.NetClass == 'Mains' && A.Net != B.Net && !(A.memberOfFootprint('K1') && B.memberOfFootprint('K1'))"))
+
+# Mains tracks carry the load, up to 10 A. 2 mm is the least: the load path wants about 5 mm (kicad/README.md).
+(rule "Mains track width"
+	(constraint track_width (min 2mm))
+	(condition "A.NetClass == 'Mains'"))
+
+# COM's track has to leave between the coil pins, inside the dam: through the air it is nearer them than 6 mm,
+# as the relay's own pins are, but its creepage is checked above. Later rules take precedence.
+(rule "Relay COM track past the coil pins"
+	(constraint clearance (min 1.5mm))
+	(condition "A.NetName == '/L_IN' && A.Type == 'Track' && B.memberOfFootprint('K1') && (B.Pad_Number == '2' || B.Pad_Number == '5')"))
+
+# The coil's own tracks leave its pins beside COM and its track, as near them as the pins are: 3 mm through the
+# air, inside the rule area 'Relay coil end'. Their
+# creepage, round the dam, is checked above.
+(rule "Relay coil tracks beside COM"
+	(constraint clearance (min 3mm))
+	(condition "A.Type == 'Track' && A.intersectsArea('Relay coil end') && (A.NetName == '/RELAY_COIL' || A.NetName == '+5V') && B.NetName == '/L_IN'"))
+

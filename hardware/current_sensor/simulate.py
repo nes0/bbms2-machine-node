@@ -3,7 +3,7 @@
 # dependencies = ["numpy", "matplotlib"]
 # ///
 """
-A simulation of the reader's current-sensor circuit. Run it with `uv run current_sensor/simulate.py`;
+A simulation of the reader's current-sensor circuit. Run it with `uv run hardware/current_sensor/simulate.py`;
 it prints its findings and saves graphs beside this file.
 
 The circuit (U1 is one dual rail-to-rail CMOS op-amp, such as an MCP6002, on the ESP32's 3.3 V):

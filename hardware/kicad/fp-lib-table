@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "machine-node")(type "KiCad")(uri "${KIPRJMOD}/lib/machine-node.pretty")(options "")(descr "Footprints made for this board: module headers, lever connectors, mounting holes"))
+)
