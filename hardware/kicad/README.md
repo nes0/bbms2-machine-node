@@ -34,7 +34,7 @@ personal one, so that the project opens the same on any computer. A footprint's 
 
 **The board uses the SRD alone** (10 A), on KiCad's footprint: a 30 A load path would need copper this board
 hasn't room for. The SLA's footprint and the overlapped one stay in the library.
-| Fuse: glass, 10 × 3 mm, axial leads | `Device:Fuse` | `machine-node:Fuse_Axial_L10.0mm_D3.0mm_P15.24mm_Horizontal`: lying flat, its leads bent down 2.6 mm from each end of the body. Pads 2.0 on 1.0 mm holes. No 3D model |
+| Fuse: ceramic, 10 × 3 mm, axial leads | `Device:Fuse` | `machine-node:Fuse_Axial_L10.0mm_D3.0mm_P15.24mm_Horizontal`: lying flat, its leads bent down 2.6 mm from each end of the body. Pads 2.0 on 1.0 mm holes. No 3D model |
 | Current transformer: ZMCT103C | `Transformer:ZMCT103C` | `Transformer_THT:Transformer_Zeming_ZMCT103C` (KiCad's own: pins 11.8 apart on 1.2 mm holes, body 18.2 × 10.2, as the datasheet) |
 | RFID reader: RDM6300 | `machine-node:RDM6300` | `machine-node:RFID_RDM6300` |
 | ESP32 dev board, 30 pin | `machine-node:ESP32_DevKit_30pin` | `machine-node:ESP32_DevKit_30pin_W25.4mm_Socket` |
@@ -104,19 +104,19 @@ or a no-connect flag.
 
 | Block | What's in it |
 |---|---|
-| Mains | J1 (L in), J3 (L out), J2 (N in) and J8 (N out): solder pads for 2.5 mm² wires to the lever block. F1, a glass fuse soldered in, feeds only the power supply. The relay, K1, switches L in to L out. The machine's neutral comes back on the board from J2 to J8, and J8's wire passes through the CT, T1, on its way to the lever block: the CT is on N rather than L, so its secondary isn't coupled to the line's potential through the wire's insulation. PE goes straight through the lever block |
+| Mains | J1 (L in), J3 (L out), J2 (N in) and J8 (N out): solder pads for 2.5 mm² wires to the lever block. F1, a ceramic fuse soldered in, feeds only the power supply. The relay, K1, switches L in to L out. The machine's neutral comes back on the board from J2 to J8, and J8's wire passes through the CT, T1, on its way to the lever block: the CT is on N rather than L, so its secondary isn't coupled to the line's potential through the wire's insulation. PE goes straight through the lever block |
 | Relay driver | Q1 (AO3400A) drives K1's 5 V coil from GPIO26 through R1. R2 holds the gate low, so the relay is off while the ESP32 boots. D1 (SS14) is across the coil; D2 (red) lights while the relay is on, and D4 (green, through R17 from 5 V) whenever there's power. D2 and D4 sit under light pipes up to the lid |
 | ESP32 | VIN from the 5 V supply. The board's own 3.3 V regulator powers U3 and the display. Pins as the firmware's GPIO map; the unused pins have no-connect flags |
 | RFID reader | U2, powered from 5 V. R4 and R5 divide its TX from 5 V to 3.3 V for GPIO27 |
 | Lid | J4, the display's 8 fly leads, in its connector's order (BUSY to VCC); J5 Stop and J6 Fault, each to ground and filtered by 1 kΩ and 100 nF; J7 the piezo, through 100 Ω from GPIO13. Pin headers for crimped Dupont-style housings |
 | Current sensor | As [`../current_sensor/`](../current_sensor/README.md), renumbered: Rb is R9, the TVS D3, R1-R7 are R10-R16, C1 and C2 are C5 and C6, and U1 is U3 |
 
-**Changes to the current sensor's values.** R13 (R4 in the sensor's README) is 3 MΩ, not 3.3 MΩ: 3.3 MΩ isn't
-in the economic list. The zero then reads about 0.32 V instead of 0.29 V, and the gain is 0.3% lower. The
-firmware measures the zero for itself, and 0.32 V is well within `current_zero_tolerance_mv` of the default.
-U3 is an MCP6002, because the TLV9002 isn't in the list. The sensor's README rates the MCP6002 as working, with
-up to 4.5 mV offset: a true 2.5 A reads 2.18 to 2.55 A, not 2.30 to 2.54 A. A TLV9002 has the same pins and drops
-straight in. The burden, R9, is 0805 for its surge rating.
+**Choices from the current sensor's values.** R13 (R4 in the sensor's README) is 3 MΩ, because 3.3 MΩ isn't in
+the economic list; the sensor's README and simulation have been changed to match (zero about 0.32 V, 61.4 mV per
+amp). The firmware measures the zero for itself, and 0.32 V is well within `current_zero_tolerance_mv` of the
+default. U3 is an MCP6002, because the TLV9002 isn't in the list. The sensor's README rates the MCP6002 as working,
+with up to 4.5 mV offset: a true 2.5 A reads 2.17 to 2.54 A, against 2.29 to 2.53 A for a TLV9002. A TLV9002 has
+the same pins and drops straight in. The burden, R9, is 0805 for its surge rating.
 
 ## Parts for JLCPCB assembly
 
@@ -150,8 +150,12 @@ the current list is at <https://lrks.github.io/jlcpcb-economic-parts/economic-pa
 
 - the ESP32 board's 15-way sockets (two, 8.5 mm high)
 - the RDM6300
-- the power supply, on four single 2.54 mm header pins (2.5 mm plastic) soldered into both boards, and F1: a 10 × 3 mm glass fuse with axial leads, soldered in. It only blows if the supply
-  fails for good, so it needn't be replaceable. T500mA is a placeholder: size it to the supply's inrush
+- the power supply, on four single 2.54 mm header pins (2.5 mm plastic) soldered into both boards, and F1: an F1.6A 250 V ceramic (sand-filled) fuse, 10 × 3 mm with axial leads, soldered in. It only blows if
+  the supply fails for good, so it needn't be replaceable. Sized for the supply's switch-on surge: its 6.8 µF
+  input capacitor charging through its 5 Ω inrush thermistor is about 72 A peak and 0.09 A²s at 253 V, and a
+  fast-blow fuse that has to take that on every switch-on wants about five times as much melting I²t (an F1.6A
+  has about 1.5 A²s). 1 A and below are too close. Ceramic rather than glass for its breaking capacity: a glass
+  fuse this size may only break about 35 A at 250 V, far less than a supply's prospective fault current
 - K1 (the SRD), T1, and the pin headers J4 to J7
 - the wires at J1, J2, J3 and J8
 

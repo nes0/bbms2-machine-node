@@ -9,7 +9,7 @@ it prints its findings and saves graphs beside this file.
 The circuit (U1 is one dual rail-to-rail CMOS op-amp, such as an MCP6002, on the ESP32's 3.3 V):
 
                 R1 22k            R2 22k
-    CT ──┬──┬───/\\/\\/──┬──────────/\\/\\/─────┐
+    CT ──┬──┬───/\/\/──┬──────────/\/\/─────┐
          │  │          │   ┌──────────┐     │
         Rb  TVS        └───┤−   U1a   ├─────┴── A
         47R │          ┌───┤+         │
@@ -18,12 +18,12 @@ The circuit (U1 is one dual rail-to-rail CMOS op-amp, such as an MCP6002, on the
 
                      3V3
                       │
-                     R4 3M3
+                     R4 3M
            R3 100k    │    ┌──────────┐          R7 1k
-    A ─────/\\/\\/──────┼────┤+   U1b   ├──┬───────/\\/\\/──┬── ADC pin
+    A ─────/\/\/──────┼────┤+   U1b   ├──┬───────/\/\/──┬── ADC pin
                       │  ┌─┤−         │  │              │
                   C1 4µ7 │ └──────────┘  │           C2 100n
-                      │  ├────/\\/\\/──────┘              │
+                      │  ├────/\/\/──────┘              │
                      GND │   R5 20k                    GND
                         R6 10k
                          │
@@ -73,7 +73,7 @@ class Parts:
         self.r1 = 22e3
         self.r2 = 22e3
         self.r3 = 100e3
-        self.r4 = 3.3e6
+        self.r4 = 3.0e6  # 3.3M would give 0.29 V at zero, but isn't in JLCPCB's economic parts list
         self.r5 = 20e3
         self.r6 = 10e3
         self.r7 = 1e3

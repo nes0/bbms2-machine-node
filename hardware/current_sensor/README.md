@@ -20,7 +20,7 @@ GND ─┴──┴──────────┘
 
                  3V3
                   │
-                 R4 3M3
+                 R4 3M
        R3 100k    │    ┌──────────┐          R7 1k
 A ─────/\/\/──────┼────┤+   U1b   ├──┬───────/\/\/──┬── ADC pin (GPIO34)
                   │  ┌─┤−         │  │              │
@@ -39,7 +39,7 @@ A ─────/\/\/──────┼────┤+   U1b   ├──┬
 | TVS | bidirectional, 5 V (SMAJ5.0CA or similar) | only conducts in a large surge or if Rb fails. Not signal diodes: they would conduct in normal use |
 | R1, R2 | 22 kΩ, 1% | |
 | R3 | 100 kΩ, 1% | |
-| R4 | 3.3 MΩ, 1% | |
+| R4 | 3 MΩ, 1% | 3.3 MΩ would put the zero at 0.29 V, but isn't in JLCPCB's economic parts list |
 | R5 | 20 kΩ, 1% | |
 | R6 | 10 kΩ, 1% | |
 | R7 | 1 kΩ | |
@@ -54,7 +54,7 @@ A ─────/\/\/──────┼────┤+   U1b   ├──┬
    come out positive; on positive half-cycles the output sits at 0 V because it can go no lower. There is no
    diode, so no diode drop.
 3. **Average and offset (R3, C1, R4).** A 0.46 s time constant smooths the half-cycles to their average. R4
-   lifts the resting level so that zero current reads about 0.29 V at the pin, clear of the bottom 0.15 V
+   lifts the resting level so that zero current reads about 0.32 V at the pin, clear of the bottom 0.15 V
    that the ESP32's ADC cannot read.
 4. **Gain and buffer (U1b).** Multiplies the smoothed voltage by 3. Amplifying after smoothing, not before,
    leaves room for the peaks in U1a. R7 and C2 give the ADC a steady source.
@@ -73,14 +73,14 @@ Why it is this way:
 
 ## What the ESP32 sees
 
-About **294 mV with the machine off, rising by 61.6 mV for each amp** (sine wave, rms).
+About **322 mV with the machine off, rising by 61.4 mV for each amp** (sine wave, rms).
 
 | Machine current | ADC pin |
 |---|---|
-| 0 A | 0.29 V |
-| 2.5 A | 0.45 V |
-| 13 A | 1.09 V |
-| 30 A | 2.14 V |
+| 0 A | 0.32 V |
+| 2.5 A | 0.47 V |
+| 13 A | 1.12 V |
+| 30 A | 2.16 V |
 | about 35 A | the top of the ADC's range |
 
 To change the range, change Rb: the millivolts per amp are in proportion to it. Check first that the
@@ -97,10 +97,10 @@ offsets spread over their data-sheet limits):
 
 | Op-amp (offset limit) | A true 1 A reads | A true 2.5 A reads | A true 13 A reads |
 |---|---|---|---|
-| TLV9002 (±1.6 mV) | 0.82 to 1.01 A | 2.30 to 2.54 A | 12.5 to 13.3 A |
-| MCP6002 (±4.5 mV) | 0.71 to 1.02 A | 2.18 to 2.55 A | 12.4 to 13.3 A |
+| TLV9002 (±1.6 mV) | 0.82 to 1.01 A | 2.29 to 2.53 A | 12.5 to 13.3 A |
+| MCP6002 (±4.5 mV) | 0.71 to 1.02 A | 2.17 to 2.54 A | 12.4 to 13.3 A |
 
-The zero reading was between 278 and 333 mV on every board.
+The zero reading was between 306 and 362 mV on every board.
 
 **Speed.** A reading reaches 90% of its final value in 1.0 s. A 10 A machine crosses a 2.5 A threshold 0.13 s
 after it is switched on and 0.63 s after it is switched off. Five seconds after switch-off the pin is within
@@ -123,7 +123,7 @@ diodes again carry 0.09 mA at most.
 **Currents that aren't sine waves.** The circuit measures the average of the rectified current, and the
 firmware scales that as if it were a sine wave. Other shapes read lower than their true rms: a 10 A sine
 chopped at 90° (7.07 A rms) reads 5.1 A. That is fine for a threshold. A load that draws current in one
-direction only reads the same whichever way round it is (5.46 A and 5.47 A), which is the check that
+direction only reads the same whichever way round it is (5.44 A and 5.45 A), which is the check that
 half-wave rectification is enough.
 
 ![Pin voltage against current](transfer.png)
@@ -136,10 +136,10 @@ whichever its sign.
 
 | U1a's offset | A true 2.5 A reads |
 |---|---|
-| 0 | 2.47 A |
-| ±1.6 mV (TLV9002 or TLV9062 at its limit) | 2.40 to 2.44 A |
-| ±4.5 mV (MCP6002 at its limit) | 2.26 to 2.31 A |
-| ±7 mV (LMV358 at its limit) | 2.15 to 2.19 A |
+| 0 | 2.46 A |
+| ±1.6 mV (TLV9002 or TLV9062 at its limit) | 2.39 to 2.44 A |
+| ±4.5 mV (MCP6002 at its limit) | 2.26 to 2.30 A |
+| ±7 mV (LMV358 at its limit) | 2.14 to 2.19 A |
 
 A TLV9002 or TLV9062 is the one to fit. An MCP6002 works. An LMV358 is best avoided.
 

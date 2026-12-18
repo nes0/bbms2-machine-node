@@ -8,6 +8,7 @@ its GPIO map (the [Hardware](../firmware/README.md#hardware) section there) is w
 | [`current_sensor/`](current_sensor/README.md) | the current-transformer circuit: design, part values, simulation |
 | [`modules.md`](modules.md) | the ready-made modules' and relays' dimensions and pinouts (ESP32 dev board, e-paper, power supply, relays) |
 | [`kicad/`](kicad/README.md) | KiCad 9 project: the schematic and the PCB |
+| [`assembly/`](assembly/README.md) | the assembly and installation guides, for volunteers, with their figures (drafts) |
 | [`openscad/`](openscad/README.md) | the box, the layout, and the 3D-printed skeleton that holds the PCB, display, antenna, piezo and lever connectors inside the junction box |
 | [`reference/`](reference/README.md) | datasheets and other people's drawings, kept locally and **not checked in** |
 
@@ -36,8 +37,8 @@ machine, so a reader can be wired in or swapped out without tools.
   clearance at the corners
 - **Power supply: chosen.** An SM-PLG06A, 5 V ([`modules.md`](modules.md#power-supply-sm-plg06a-5-v)), standing
   2.5 mm above the board on four single header pins soldered into both boards (the parts under it need the room), and fed from the machine's mains supply. The module has a fuse of its own; ours, F1, in the line
-  before it, only blows if the module fails for good, so it needn't be replaceable. It's a 10 × 3 mm glass
-  fuse with axial leads, soldered in, fitted by hand: along the right-hand edge beside the module's AC end
+  before it, only blows if the module fails for good, so it needn't be replaceable. It's an F1.6A ceramic
+  fuse, 10 × 3 mm with axial leads, soldered in, fitted by hand: along the right-hand edge beside the module's AC end
 - The isolation distances (creepage and clearance) between mains copper and the 5 V side, and the standard
   they come from. They decide how the board is divided between mains and low voltage, and whether it needs slots. The
   draft board assumes 6 mm, clearance and creepage (`kicad/machine-node.kicad_dru`), with all the mains copper at

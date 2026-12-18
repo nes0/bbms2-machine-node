@@ -38,7 +38,7 @@ buzzer with its own oscillator will sound too, but all its notes are the same pi
 else for the tenth of a second or so that the notes take.
 
 **Current sensor.** A current transformer on the machine's supply feeds an op-amp rectifier and filter, which
-gives the pin a steady voltage: about 0.29 V with the machine off, rising by about 62 mV for each amp. The
+gives the pin a steady voltage: about 0.32 V with the machine off, rising by about 61 mV for each amp. The
 circuit, its part values and the results of simulating it are in
 [`hardware/current_sensor/README.md`](../hardware/current_sensor/README.md). The reader measures the zero itself whenever the relay has been off for five
 seconds, so there is nothing to calibrate. For a different circuit, set `current_mv_per_amp` and

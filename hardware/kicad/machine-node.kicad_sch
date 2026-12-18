@@ -1751,7 +1751,7 @@
 		(dnp no)
 		(uuid "c56c3b1f-904f-409a-9451-7b3bc3015d09")
 		(property "Reference" "F1" (at 58.42 31.75 90) (effects (font (size 1.27 1.27))))
-		(property "Value" "T500mA" (at 58.42 40 90) (effects (font (size 1.27 1.27))))
+		(property "Value" "F1.6A ceramic" (at 58.42 40 90) (effects (font (size 1.27 1.27))))
 		(property
 			"Footprint"
 			"machine-node:Fuse_Axial_L10.0mm_D3.0mm_P15.24mm_Horizontal"

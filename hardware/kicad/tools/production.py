@@ -11,7 +11,7 @@ board (KiCad's open copy isn't seen until it's saved).
 
     python3 production.py [machine-node.kicad_pcb]
 
-Rotations go to JLCPCB as KiCad has them, but for ROTATE's corrections (none so far). Check the placement
+Rotations go to JLCPCB as KiCad has them, but for ROTATE's corrections (Q1 and U3). Check the placement
 preview on JLCPCB's site before ordering, the polarised parts above all (D1, D2, D4, Q1, U3).
 """
 
@@ -34,10 +34,10 @@ NAME = "machine-node"
 
 LAYERS = "F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,F.Mask,B.Mask,Edge.Cuts"
 
-# [footprint name pattern, degrees to add]: where JLCPCB's part is drawn turned from KiCad's footprint. Fill in
-# from what JLCPCB's preview shows. Corrections often needed for KiCad's own footprints (unconfirmed here; check the
-# preview first): ('^SOT-23', 180) for Q1, ('^SOIC-', 270) for U3.
-ROTATE = []
+# [footprint name pattern, degrees to add, anticlockwise as JLCPCB counts them]: where JLCPCB's part is drawn
+# turned from KiCad's footprint. From JLCPCB's preview (2026-12-16): Q1 was 180° out, and U3 needed turning 90°
+# clockwise. The diodes and LEDs were right as they were: the preview's "+" is on the anode, as on the board.
+ROTATE = [("^SOT-23", 180), ("^SOIC-", 270)]
 
 # What the parts on the board stand on or plug into, that the schematic has no symbol for: ref -> [(qty, part)]
 EXTRAS = {
