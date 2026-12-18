@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="900" height="330" fill="#ffffff"/>
+<rect x="60.00" y="40.00" width="220.00" height="145.00" rx="8" stroke="#1d1d1d" stroke-width="1.8" fill="none"/>
+<rect x="72.00" y="52.00" width="196.00" height="121.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<line x1="84.00" y1="72.00" x2="234.00" y2="72.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="84.00" y1="90.00" x2="204.00" y2="90.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="84.00" y1="108.00" x2="254.00" y2="108.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="84.00" y1="126.00" x2="174.00" y2="126.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="50.00,190.00 290.00,190.00 310.00,210.00 30.00,210.00" stroke="#1d1d1d" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="296.00" y="196.00" width="10.00" height="8.00" rx="0" stroke="#1d1d1d" stroke-width="1.2" fill="none"/>
+<path d="M 306 200 C 380 200 380 178 470 178" stroke="#1d1d1d" stroke-width="4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 306 200 C 380 200 380 178 470 178" stroke="#ffffff" stroke-width="1.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="495.00" y="95.00" width="300.00" height="165.00" rx="6" stroke="#1d1d1d" stroke-width="1.8" fill="none"/>
+<rect x="470.00" y="164.00" width="28.00" height="28.00" rx="5" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<circle cx="545.00" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="545.00" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="560.70" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="560.70" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="576.40" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="576.40" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="592.10" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="592.10" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="607.80" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="607.80" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="623.50" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="623.50" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="639.20" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="639.20" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="654.90" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="654.90" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="670.60" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="670.60" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="686.30" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="686.30" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="702.00" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="702.00" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="717.70" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="717.70" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="733.40" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="733.40" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="749.10" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="749.10" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="764.80" cy="106.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<circle cx="764.80" cy="249.00" r="3.40" stroke="#a0a0a0" stroke-width="1" fill="none"/>
+<rect x="675.00" y="120.00" width="95.00" height="115.00" rx="2" stroke="#a0a0a0" stroke-width="1.2" fill="none"/>
+<text x="722.00" y="182.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="722.00" dy="0.00">ESP32</tspan></text>
+<polyline points="780.00,125.00 788.00,125.00 788.00,145.00 780.00,145.00 780.00,165.00 788.00,165.00 788.00,185.00" stroke="#a0a0a0" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="508.00" y="118.00" width="18.00" height="18.00" rx="0" stroke="#1d1d1d" stroke-width="1.2" fill="none"/>
+<circle cx="517.00" cy="127.00" r="5.00" stroke="#1d1d1d" stroke-width="1.2" fill="none"/>
+<rect x="508.00" y="219.00" width="18.00" height="18.00" rx="0" stroke="#d9480f" stroke-width="2" fill="#fde3d4"/>
+<circle cx="517.00" cy="228.00" r="5.00" stroke="#d9480f" stroke-width="1.6" fill="none"/>
+<circle cx="517.00" cy="127.00" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="517.00" y1="127.00" x2="440.00" y2="70.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="436.00" y="74.55" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="end" font-weight="normal"><tspan x="436.00" dy="0.00">EN: restarts the board</tspan></text>
+<circle cx="517.00" cy="237.00" r="2.60" stroke="#d9480f" stroke-width="1" fill="#d9480f"/>
+<line x1="517.00" y1="237.00" x2="440.00" y2="290.00" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<text x="436.00" y="294.55" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#d9480f" text-anchor="end" font-weight="normal"><tspan x="436.00" dy="0.00">BOOT: hold it down if the computer</tspan><tspan x="436.00" dy="16.25">waits at &#x27;Connecting...&#x27;</tspan></text>
+<text x="380.00" y="238.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="380.00" dy="0.00">a USB-C cable that carries data</tspan><tspan x="380.00" dy="15.00">(a charge-only cable won&#x27;t work)</tspan></text>
+<text x="170.00" y="240.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="170.00" dy="0.00">a computer with a copy of the</tspan><tspan x="170.00" dy="15.00">repository, and uv installed</tspan></text>
+<text x="722.00" y="82.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="722.00" dy="0.00">antenna end</tspan></text>
+</svg>

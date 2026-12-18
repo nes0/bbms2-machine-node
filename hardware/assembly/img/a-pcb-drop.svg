@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330">
+<rect width="880" height="330" fill="#ffffff"/>
+<polygon points="80.00,260.00 80.00,120.00 104.00,120.00 104.00,150.00 130.00,150.00 130.00,158.00 104.00,158.00 104.00,186.00 130.00,186.00 130.00,194.00 104.00,194.00 104.00,260.00" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="760.00,260.00 760.00,130.00 746.00,130.00 736.00,146.00 746.00,160.00 746.00,186.00 726.00,186.00 726.00,194.00 746.00,194.00 746.00,260.00" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="60.00" y1="260.00" x2="800.00" y2="260.00" stroke="#a0a0a0" stroke-width="1.4" stroke-linecap="round"/>
+<text x="92.00" y="282.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="92.00" dy="0.00">front</tspan></text>
+<text x="752.00" y="282.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="752.00" dy="0.00">back</tspan></text>
+<rect x="106.00" y="158.00" width="638.00" height="28.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<g transform="rotate(-9 110 172)">
+<rect x="110.00" y="158.00" width="636.00" height="14.00" rx="0" stroke="#d9480f" stroke-width="2" fill="#fde3d4"/>
+</g>
+<line x1="690.00" y1="40.00" x2="690.00" y2="82.80" stroke="#d9480f" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="690.00,90.00 686.50,81.71 693.50,81.71" stroke="#d9480f" stroke-width="1" fill="#d9480f" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170.00" y="250.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#d9480f" text-anchor="start" font-weight="normal"><tspan x="170.00" dy="0.00">1  front edge in under the lip</tspan></text>
+<text x="520.00" y="30.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#d9480f" text-anchor="start" font-weight="normal"><tspan x="520.00" dy="0.00">2  press the back edge down</tspan><tspan x="520.00" dy="15.62">    past the clips: they click</tspan></text>
+<circle cx="740.00" cy="146.00" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="740.00" y1="146.00" x2="820.00" y2="100.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="824.00" y="104.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="824.00" dy="0.00">clip</tspan></text>
+<circle cx="118.00" cy="154.00" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="118.00" y1="154.00" x2="60.00" y2="80.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="56.00" y="84.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="end" font-weight="normal"><tspan x="56.00" dy="0.00">lip</tspan></text>
+<text x="430.00" y="212.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="430.00" dy="0.00">dashed: where it ends up</tspan></text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="300" viewBox="0 0 860 300">
+<rect width="860" height="300" fill="#ffffff"/>
+<rect x="40.00" y="200.00" width="300.00" height="16.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<text x="190.00" y="236.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="190.00" dy="0.00">board</tspan></text>
+<polygon points="110.00,200.00 230.00,200.00 234.00,175.00 114.00,175.00" stroke="#1d1d1d" stroke-width="1.8" fill="#efefef" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="122.00" y1="216.00" x2="122.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="126.00" y1="175.00" x2="139.60" y2="90.00" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="146.00" y1="216.00" x2="146.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="150.00" y1="175.00" x2="163.60" y2="90.00" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="170.00" y1="216.00" x2="170.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="174.00" y1="175.00" x2="187.60" y2="90.00" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="194.00" y1="216.00" x2="194.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="198.00" y1="175.00" x2="211.60" y2="90.00" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="218.00" y1="216.00" x2="218.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="222.00" y1="175.00" x2="235.60" y2="90.00" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<polygon points="260.00,200.00 320.00,200.00 320.00,192.00 268.00,192.00 268.00,80.00 260.00,80.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="278.00" y="120.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="278.00" dy="0.00">square</tspan></text>
+<line x1="53.60" y1="63.60" x2="66.40" y2="76.40" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="53.60" y1="76.40" x2="66.40" y2="63.60" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<text x="80.00" y="66.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="80.00" dy="0.00">Leaning: the plug won&#x27;t fit</tspan></text>
+<rect x="460.00" y="200.00" width="300.00" height="16.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<text x="610.00" y="236.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="610.00" dy="0.00">board</tspan></text>
+<polygon points="530.00,200.00 650.00,200.00 650.00,175.00 530.00,175.00" stroke="#d9480f" stroke-width="1.8" fill="#fde3d4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="542.00" y1="216.00" x2="542.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="542.00" y1="175.00" x2="542.00" y2="90.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<line x1="566.00" y1="216.00" x2="566.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="566.00" y1="175.00" x2="566.00" y2="90.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<line x1="590.00" y1="216.00" x2="590.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="590.00" y1="175.00" x2="590.00" y2="90.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<line x1="614.00" y1="216.00" x2="614.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="614.00" y1="175.00" x2="614.00" y2="90.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<line x1="638.00" y1="216.00" x2="638.00" y2="228.00" stroke="#a0a0a0" stroke-width="3" stroke-linecap="round"/>
+<line x1="638.00" y1="175.00" x2="638.00" y2="90.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<polygon points="680.00,200.00 740.00,200.00 740.00,192.00 688.00,192.00 688.00,80.00 680.00,80.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="698.00" y="120.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="698.00" dy="0.00">square</tspan></text>
+<polyline points="472.00,70.00 477.60,76.40 488.80,62.80" stroke="#d9480f" stroke-width="3.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="500.00" y="66.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="500.00" dy="0.00">Square to the board</tspan></text>
+<text x="40.00" y="270.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="40.00" dy="0.00">Solder one pin, check it against a small square (or the jig), reheat that pin to adjust, then the rest.</tspan></text>
+</svg>

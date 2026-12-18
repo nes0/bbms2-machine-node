@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250">
+<rect width="880" height="250" fill="#ffffff"/>
+<rect x="60.00" y="102.00" width="320.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<text x="220.00" y="125.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="220.00" dy="0.00">outer sheath</tspan></text>
+<line x1="380.00" y1="110.00" x2="640.00" y2="110.00" stroke="#1d1d1d" stroke-width="6" stroke-linecap="round"/>
+<line x1="380.00" y1="110.00" x2="640.00" y2="110.00" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+<line x1="640.00" y1="110.00" x2="684.00" y2="110.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<text x="692.00" y="114.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="692.00" dy="0.00">brown (L)</tspan></text>
+<line x1="380.00" y1="120.00" x2="640.00" y2="120.00" stroke="#1d1d1d" stroke-width="6" stroke-linecap="round"/>
+<line x1="380.00" y1="120.00" x2="640.00" y2="120.00" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+<line x1="640.00" y1="120.00" x2="684.00" y2="120.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<text x="692.00" y="124.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="692.00" dy="0.00">blue (N)</tspan></text>
+<line x1="380.00" y1="130.00" x2="660.00" y2="130.00" stroke="#1d1d1d" stroke-width="6" stroke-linecap="round"/>
+<line x1="380.00" y1="130.00" x2="660.00" y2="130.00" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+<line x1="660.00" y1="130.00" x2="704.00" y2="130.00" stroke="#d9480f" stroke-width="3" stroke-linecap="round"/>
+<text x="712.00" y="134.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="712.00" dy="0.00">green/yellow (E)</tspan></text>
+<line x1="510.00" y1="70.00" x2="385.60" y2="70.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="380.00,70.00 386.45,67.27 386.45,72.73" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="510.00" y1="70.00" x2="634.40" y2="70.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="640.00,70.00 633.55,72.73 633.55,67.27" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="510.00" y="64.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="510.00" dy="0.00">cores: as long as they need to be, no more</tspan></text>
+<line x1="662.00" y1="166.00" x2="645.60" y2="166.00" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="640.00,166.00 646.45,163.27 646.45,168.73" stroke="#d9480f" stroke-width="1" fill="#d9480f" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="662.00" y1="166.00" x2="678.40" y2="166.00" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="684.00,166.00 677.55,168.73 677.55,163.27" stroke="#d9480f" stroke-width="1" fill="#d9480f" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="662.00" y="184.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="middle" font-weight="normal"><tspan x="662.00" dy="0.00">11 mm</tspan></text>
+<text x="560.00" y="200.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="560.00" dy="0.00">earth 20 mm longer: if the cable is ever pulled, it&#x27;s the last to come out</tspan></text>
+</svg>

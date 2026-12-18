@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="270" viewBox="0 0 780 270">
+<rect width="780" height="270" fill="#ffffff"/>
+<rect x="60.00" y="190.00" width="660.00" height="19.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<text x="70.00" y="228.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="70.00" dy="0.00">board</tspan></text>
+<rect x="330.00" y="154.00" width="120.00" height="36.00" rx="6" stroke="#d9480f" stroke-width="2" fill="#fde3d4"/>
+<text x="390.00" y="176.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="390.00" dy="0.00">F1.6A</tspan></text>
+<polyline points="330.00,172.00 304.56,172.00 298.56,180.00 298.56,220.00" stroke="#1d1d1d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="450.00,172.00 475.44,172.00 481.44,180.00 481.44,220.00" stroke="#1d1d1d" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="390.00" y1="120.00" x2="335.60" y2="120.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="330.00,120.00 336.45,117.27 336.45,122.73" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="390.00" y1="120.00" x2="444.40" y2="120.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="450.00,120.00 443.55,122.73 443.55,117.27" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390.00" y="114.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="390.00" dy="0.00">10 mm</tspan></text>
+<line x1="330.00" y1="150.00" x2="330.00" y2="114.00" stroke="#a0a0a0" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="450.00" y1="150.00" x2="450.00" y2="114.00" stroke="#a0a0a0" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="465.72" y1="144.00" x2="455.60" y2="144.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="450.00,144.00 456.45,141.27 456.45,146.73" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="465.72" y1="144.00" x2="475.84" y2="144.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="481.44,144.00 474.99,146.73 474.99,141.27" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="465.72" y="137.85" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="465.72" dy="0.00"></tspan></text>
+<text x="489.44" y="148.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="489.44" dy="0.00">2.6 mm</tspan></text>
+<line x1="481.44" y1="168.00" x2="481.44" y2="132.00" stroke="#a0a0a0" stroke-width="0.8" stroke-linecap="round"/>
+<line x1="390.00" y1="242.00" x2="304.16" y2="242.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="298.56,242.00 305.01,239.27 305.01,244.73" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="390.00" y1="242.00" x2="475.84" y2="242.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="481.44,242.00 474.99,244.73 474.99,239.27" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="390.00" y="262.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="390.00" dy="0.00">15.24 mm between the leads (the holes)</tspan></text>
+<text x="390.00" y="28.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="390.00" dy="0.00">Bend each lead 2.6 mm from the body, gripping the lead with pliers between the bend and the body:</tspan></text>
+<text x="390.00" y="46.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="390.00" dy="0.00">never bend it against the ceramic end cap. Lie it flat on the board.</tspan></text>
+</svg>

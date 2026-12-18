@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<rect width="900" height="330" fill="#ffffff"/>
+<rect x="130.00" y="172.00" width="570.00" height="60.00" rx="0" stroke="#a0a0a0" stroke-width="1.2" fill="#efefef"/>
+<text x="120.00" y="208.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="end" font-weight="normal"><tspan x="120.00" dy="0.00">deck</tspan></text>
+<rect x="130.00" y="68.00" width="570.00" height="60.00" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="120.00" y="104.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="end" font-weight="normal"><tspan x="120.00" dy="0.00">flap</tspan></text>
+<rect x="150.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<rect x="158.00" y="168.00" width="40.00" height="6.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<rect x="210.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<rect x="218.00" y="126.00" width="40.00" height="6.00" rx="0" stroke="#1d1d1d" stroke-width="1" fill="#ffffff"/>
+<rect x="270.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<rect x="278.00" y="168.00" width="40.00" height="6.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<rect x="330.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<rect x="338.00" y="126.00" width="40.00" height="6.00" rx="0" stroke="#1d1d1d" stroke-width="1" fill="#ffffff"/>
+<rect x="390.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<rect x="398.00" y="168.00" width="40.00" height="6.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<rect x="450.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<rect x="458.00" y="126.00" width="40.00" height="6.00" rx="0" stroke="#1d1d1d" stroke-width="1" fill="#ffffff"/>
+<rect x="510.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<rect x="518.00" y="168.00" width="40.00" height="6.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<rect x="570.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<rect x="578.00" y="126.00" width="40.00" height="6.00" rx="0" stroke="#1d1d1d" stroke-width="1" fill="#ffffff"/>
+<rect x="630.00" y="132.00" width="56.00" height="36.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<rect x="638.00" y="168.00" width="40.00" height="6.00" rx="0" stroke="#a0a0a0" stroke-width="1" fill="#efefef"/>
+<line x1="80.00" y1="150.00" x2="706.00" y2="150.00" stroke="#d9480f" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="10 5"/>
+<polygon points="0.00,146.00 80.00,146.00 90.00,150.00 80.00,154.00 0.00,154.00" stroke="#d9480f" stroke-width="1.6" fill="#fde3d4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40.00" y="136.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="middle" font-weight="normal"><tspan x="40.00" dy="0.00">1.8 mm drill</tspan></text>
+<text x="418.00" y="50.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="418.00" dy="0.00">nine knuckles, 36 mm: five on the deck (grey), four on the flap</tspan></text>
+<text x="60.00" y="268.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="60.00" dy="0.00">1  Fit the flap&#x27;s four knuckles between the deck&#x27;s five.</tspan></text>
+<text x="60.00" y="288.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="60.00" dy="0.00">2  Run the drill through all nine by hand (a pin vice), to clear the hole: the prints come out tight.</tspan></text>
+<text x="60.00" y="308.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="60.00" dy="0.00">3  Push in a 36 mm length of 1.75 mm filament. Trim it flush; the flap should swing freely.</tspan></text>
+</svg>
