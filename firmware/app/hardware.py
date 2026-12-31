@@ -10,19 +10,12 @@
 import time
 
 import network
+import sounder
 from machine import ADC, PWM, UART, WDT, Pin, reset
 from rdm6300 import Rdm6300
 
 WIFI_RETRY_MS = 30000
 ZERO_SETTLE_MS = 5000  # after the relay opens, the current sensor's filter takes a few seconds to fall to zero
-
-# What the sounder plays: (frequency in Hz, milliseconds) for each note. The reader does nothing else
-# while one plays, so they are short. The 27 mm disc is loudest at 2880 Hz, free or in its frame (found with
-# sweep_sounder.py), and quieter away from it, so the notes stay close: the pairs are a minor third apart.
-LOUDEST = 2880
-CHIRP_FOB = ((LOUDEST, 60),)  # a fob has been read
-CHIRP_ON = ((2400, 70), (LOUDEST, 100))  # the machine has been switched on: rising
-CHIRP_OFF = ((LOUDEST, 70), (2400, 100))  # and off: falling
 
 
 class Button:
@@ -59,9 +52,10 @@ class Hardware:
         self._relay = Pin(settings["pin_relay"], Pin.OUT, value=1 - self._relay_on_level)
 
         self._buzzer = None
+        self._sound = (sounder.DEFAULT_HZ, sounder.DEFAULT_VOLUME)  # until BBMS's settings arrive
         if settings["pin_buzzer"] is not None:
             try:
-                self._buzzer = PWM(Pin(settings["pin_buzzer"]), freq=CHIRP_FOB[0][0], duty_u16=0)
+                self._buzzer = PWM(Pin(settings["pin_buzzer"]), freq=sounder.DEFAULT_HZ, duty_u16=0)
             except Exception as error:  # the reader works without it
                 print("buzzer:", repr(error))
 
@@ -107,17 +101,27 @@ class Hardware:
         self._relay_on = on
         self._relay.value(self._relay_on_level if on else 1 - self._relay_on_level)
         if changed:
-            self.chirp(CHIRP_ON if on else CHIRP_OFF)
+            self.play("on" if on else "off")
 
-    def chirp(self, notes):
-        """Play a few notes on the sounder, if there is one. Returns when they have finished."""
+    def set_sounder(self, frequency, volume):
+        """The sounder's settings, from BBMS (sounder.settings()): what every chirp from now on plays."""
+        self._sound = (frequency, volume)
+
+    def play(self, pattern, frequency=None, volume=None):
+        """
+        Play a chirp (sounder.notes()'s patterns) on the sounder, if there is one; with the settings given, or
+        else the sounder's own. Returns when it has finished.
+        """
         buzzer = self._buzzer
         if not buzzer:
             return
+        frequency = frequency or self._sound[0]
+        duty = sounder.duty_u16(self._sound[1] if volume is None else volume)
         try:
-            for frequency, milliseconds in notes:
-                buzzer.freq(frequency)
-                buzzer.duty_u16(32768)
+            for hz, milliseconds in sounder.notes(pattern, frequency):
+                if hz:
+                    buzzer.freq(hz)
+                buzzer.duty_u16(duty if hz else 0)
                 time.sleep_ms(milliseconds)
         except Exception as error:
             print("buzzer:", repr(error))
@@ -150,7 +154,7 @@ class Hardware:
         self._stop.poll()
         self._fault.poll()
         if self._rfid.poll(now):
-            self.chirp(CHIRP_FOB)
+            self.play("fob")
         if not self._wlan.isconnected() and time.ticks_diff(time.ticks_ms(), self._wifi_tried) > WIFI_RETRY_MS:
             self._wifi_connect()  # the ESP32 reconnects by itself; this is for when it has given up
 

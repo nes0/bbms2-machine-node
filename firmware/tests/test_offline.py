@@ -66,6 +66,8 @@ class FakeHardware:
         self._card = None
         self._stop = False
         self._fault = False
+        self.sound = None
+        self.played = []  # (pattern, frequency, volume) for each tuning play
 
     def tap(self, card):
         self._card = card
@@ -78,6 +80,12 @@ class FakeHardware:
 
     def set_relay(self, on):
         self.relay = on
+
+    def set_sounder(self, frequency, volume):
+        self.sound = (frequency, volume)
+
+    def play(self, pattern, frequency=None, volume=None):
+        self.played.append((pattern, frequency, volume))
 
     def amps(self):
         return self.current if self.relay else 0.0
