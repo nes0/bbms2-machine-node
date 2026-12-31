@@ -35,9 +35,13 @@ falling ones when it's switched off. The pin gives a square wave of about 2 to 3
 without its own oscillator (a bare piezo disc, or a "passive" buzzer). A piezo can go straight on the pin, with
 100 Ω or so in series; a magnetic buzzer takes more current than the pin can give and needs a transistor. A
 buzzer with its own oscillator will sound too, but all its notes are the same pitch. The reader does nothing
-else for the tenth of a second or so that the notes take. A piezo disc is loudest near its resonance, which
-depends on how it's held: `uv run sweep_sounder.py` plays a sweep of notes over USB to find it, and the notes
-are `CHIRP_*` at the top of `app/hardware.py`.
+else for the tenth of a second or so that the notes take.
+
+The sounder is loudest near its resonance, which differs from reader to reader, so its note and volume are set
+from BBMS while the reader is commissioned, as the current threshold is: start tuning in BBMS, tap a fob on the
+reader, and choose them by ear ([`docs/sounder-tuning.md`](docs/sounder-tuning.md)). The volume is the PWM's
+duty. Until BBMS sets them, the note is 2880 Hz at full volume. On the bench, `uv run sweep_sounder.py` plays a
+sweep of notes over USB.
 
 **Current sensor.** A current transformer on the machine's supply feeds an op-amp rectifier and filter, which
 gives the pin a steady voltage: about 0.32 V with the machine off, rising by about 61 mV for each amp. The
@@ -216,6 +220,7 @@ nobody can tap in without BBMS.
 | `app/screen.py` | the screens, drawn into the e-paper buffer |
 | `app/bbms_api.py` | HTTP(S) requests to BBMS |
 | `app/hardware.py` | relay, buttons, RDM6300, current sensor, Wi-Fi, watchdog |
+| `app/sounder.py` | the sounder's notes and volume, from BBMS's settings |
 | `app/rdm6300.py` | reading fobs from the RDM6300's serial frames |
 | `app/flash.py`, `app/config.py` | what's kept through a power cut; settings |
 | `app/epaper213.py`, `app/display_base.py` | e-paper driver |
@@ -224,6 +229,7 @@ nobody can tap in without BBMS.
 | `build.py` | compiling the firmware for the reader; used by the two scripts below |
 | `deploy_app.py`, `pyboard.py` | uploading to the reader over USB |
 | `sweep_sounder.py` | playing a sweep of notes on the reader's sounder, to find its loudest |
+| `docs/sounder-tuning.md` | tuning the sounder from BBMS, as the current threshold is: the device API's extension |
 | `make_release.py` | building a release to upload to BBMS |
 | `release_check.py` | the check that the version has moved on since the last release |
 | `../.github/workflows/` | CI (lint, tests, a build) and the Release job |

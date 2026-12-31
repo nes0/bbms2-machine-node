@@ -166,7 +166,9 @@ class Screen:
         elif kind == "session":
             self._session(*view[1:])
         elif kind == "current":
-            self._current(*view[1:])
+            self._live("LIVE CURRENT", *view[1:])
+        elif kind == "sounder":
+            self._live("SOUNDER", *view[1:])
         else:
             self._idle(kind, view[1:], qr)
 
@@ -215,16 +217,18 @@ class Screen:
             else:
                 self.text(font, x, 93, balance)
 
-    def _current(self, machine, amps, threshold, hint):
-        """Live current, while an admin chooses the threshold: the reading, big, against the threshold."""
-        badge = "LIVE CURRENT"
+    def _live(self, badge, machine, big, line, hint):
+        """
+        While an admin sets something up from BBMS: live current, as they choose the threshold (the reading,
+        big, against the threshold); or the sounder, as they tune it (the note being tried, and its volume).
+        """
         width = self.plain.width(badge) + 8
         self.fill(W - 2 - width, 1, width, LINE)
         self.text(self.plain, W - width + 2, 2, badge, white=True)
         self.text(self.plain, MARGIN, 2, machine, right=W - 6 - width)
         self.fill(0, 21, W, 1)
-        self.centred(self.bold, W // 2, 34, amps)
-        self.centred(self.plain, W // 2, 62, threshold)
+        self.centred(self.bold, W // 2, 34, big)
+        self.centred(self.plain, W // 2, 62, line)
         self.centred(self.plain, W // 2, 100, hint)
 
     def _idle(self, kind, details, qr):

@@ -49,6 +49,8 @@ class SimHardware:
         self._rfid = Rdm6300(self._uart)
         self._stop = False
         self._fault = False
+        self.sound = None  # the sounder's settings: (frequency, volume)
+        self.played = []  # what the sounder has played: (pattern, frequency, volume)
 
     # ---- The bench: what a person does to the reader --------------------------------------------
 
@@ -68,12 +70,21 @@ class SimHardware:
             self.relay = on
             if self.on_relay:
                 self.on_relay(on)
+            self.play("on" if on else "off")
+
+    def set_sounder(self, frequency, volume):
+        self.sound = (frequency, volume)
+
+    def play(self, pattern, frequency=None, volume=None):
+        frequency = frequency or self.sound[0]
+        self.played.append((pattern, frequency, self.sound[1] if volume is None else volume))
 
     def amps(self):
         return self.current if self.relay else 0.0
 
     def poll(self, now):
-        self._rfid.poll(now)
+        if self._rfid.poll(now):
+            self.play("fob")
 
     def take_card(self, now):
         return self._rfid.take(now)

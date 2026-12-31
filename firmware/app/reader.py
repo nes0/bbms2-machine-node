@@ -36,6 +36,7 @@ import asyncio
 import binascii
 import hashlib
 
+import sounder
 from fobs import MAX_BYTES, FobList
 from offline import Offline
 from util import log, now_ms, print_exception
@@ -43,6 +44,7 @@ from version import VERSION
 
 METER_REPORT_MS = 60000
 CURRENT_REPORT_MS = 2000  # live current, while an admin chooses the threshold (BBMS spec 05 §5.4)
+SOUNDER_CALL_MS = 2000  # while an admin tunes the sounder (docs/sounder-tuning.md)
 CURRENT_DISPLAY_MS = 5000  # the e-paper takes a few seconds to change: show a new reading at most this often
 MAX_CURRENT_SAMPLES = 60
 RETRY_MS = 15000
@@ -188,6 +190,14 @@ class Reader:
         self.next_current_send = 0
         self.shown_amps = 0  # the reading on the screen, changed at most every CURRENT_DISPLAY_MS
         self.next_amps_shown = 0
+        self.sound = None  # the sounder's saved settings, from BBMS: (frequency, volume)
+        self.tuning = False  # an admin is tuning the sounder
+        self.trial = None  # the settings being tried, while tuning: (frequency, volume)
+        self.shown_trial = None  # and those on the screen, changed at most every CURRENT_DISPLAY_MS
+        self.played = None  # BBMS's play_id of the last trial played, and the settings it was played with
+        self.played_sound = None
+        self.next_sounder_call = 0
+        self.set_sounder()
         self.next_meter_queue = now_ms() + METER_REPORT_MS
         self.next_meter_send = 0
         self.unsent_from = None  # meter readings from this seq on have never been sent
@@ -376,6 +386,9 @@ class Reader:
         kept["session_id"] = kept["in_use_by"] = None
         kept["meter"] = dict(machine.get("meter") or {})
         kept["meter"]["report_current"] = False
+        if "sounder" in machine:
+            kept["sounder"] = dict(machine.get("sounder") or {})
+            kept["sounder"]["tuning"] = False  # tuning doesn't outlast a restart
         if kept != self.flash.get("machine"):
             self.flash.set("machine", kept)
 
@@ -389,7 +402,21 @@ class Reader:
         elif not session_id:
             self.orphan = None
         self.set_threshold()
+        self.set_sounder()
         self.update_relay()
+
+    def set_sounder(self):
+        """The sounder's saved settings, and whether it's being tuned, from machine.sounder."""
+        details = (self.machine or {}).get("sounder")
+        self.sound = sounder.settings(details)
+        self.hw.set_sounder(*self.sound)
+        tuning = isinstance(details, dict) and details.get("tuning") is True
+        if tuning and not self.tuning:  # starting: whatever BBMS asks to be played first is played
+            log("sounder tuning")
+            self.trial = self.shown_trial = None
+            self.played = self.played_sound = None
+            self.next_sounder_call = 0
+        self.tuning = tuning
 
     def session_ended_by_bbms(self, summary):
         session = self.session
@@ -690,6 +717,38 @@ class Reader:
             except Exception as error:
                 print_exception(error)
 
+    # ---- Tuning the sounder: while an admin is choosing its note and volume ------------------------
+
+    async def call_sounder(self):
+        """
+        Ask BBMS for the settings to try, and play them when it asks (each new play_id). The reader reports
+        what it played last, so BBMS's page can show it, and step a sweep along as each note is heard.
+        """
+        self.next_sounder_call = now_ms() + SOUNDER_CALL_MS
+        frequency, volume = self.played_sound or self.sound
+        result = await self.call(
+            "POST", "sounder", {"frequency_hz": frequency, "volume": volume, "played": self.played}
+        )
+        if result.status == 404 or (result.ok and result.data.get("tuning") is False):
+            self.stop_tuning()  # over, or a BBMS without tuning
+            return
+        if not result.ok:
+            return  # keep asking at the same pace
+        data = result.data
+        self.trial = sounder.settings(data, self.trial or self.sound)
+        play_id = data.get("play_id")
+        if play_id is not None and play_id != self.played:
+            self.hw.play(data.get("pattern") or "fob", *self.trial)
+            self.played = play_id
+            self.played_sound = self.trial
+
+    def stop_tuning(self):
+        log("sounder tuning over")
+        self.tuning = False
+        self.trial = self.shown_trial = None
+        if self.machine and isinstance(self.machine.get("sounder"), dict):
+            self.machine["sounder"]["tuning"] = False  # until BBMS says otherwise
+
     # ---- The main loop --------------------------------------------------------------------------
 
     async def _watch_inputs(self):
@@ -750,6 +809,8 @@ class Reader:
             await self.send_events()
         elif self.fobs_wanted and idle:
             await self.load_fobs()
+        elif self.tuning and now >= self.next_sounder_call:
+            await self.call_sounder()
         elif self.reporting_current() and self.current_samples and now >= self.next_current_send:
             await self.send_current()
         elif not self.qr_settled:
@@ -757,6 +818,7 @@ class Reader:
 
         if now >= self.next_amps_shown:
             self.shown_amps = self.amps
+            self.shown_trial = self.trial
             self.next_amps_shown = now + CURRENT_DISPLAY_MS
 
         await self.redraw()
@@ -794,6 +856,15 @@ class Reader:
                 "%.1f A" % amps,
                 state,
                 "Tap fob or press Stop to end" if self.session else "Tap in to switch it on",
+            )
+        if self.tuning:
+            frequency, volume = self.shown_trial or self.sound
+            return (
+                "sounder",
+                machine.get("name") or "",
+                "%d Hz" % frequency,
+                "Volume %d%%" % volume,
+                "Tap fob or press Stop to end" if self.session else "Set it in BBMS",
             )
         if self.session:
             s = self.session
