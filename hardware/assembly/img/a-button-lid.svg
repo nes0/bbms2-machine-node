@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="350" viewBox="0 0 1020 350">
+<rect width="1020" height="350" fill="#ffffff"/>
+<g transform="translate(60 0)">
+<path d="M 235.0 133.9 A 70 70 0 1 0 235.0 186.1 Z" stroke="#d9480f" stroke-width="2.4" fill="#fde3d4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170.00" y="165.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="middle" font-weight="normal"><tspan x="170.00" dy="0.00">hole in the lid</tspan></text>
+<line x1="290.00" y1="160.00" x2="248.16" y2="160.00" stroke="#1d1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="240.96,160.00 249.25,156.50 249.25,163.50" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="296.00" y="154.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="296.00" dy="0.00">the flat: towards the</tspan><tspan x="296.00" dy="15.00">right-hand end of the lid</tspan></text>
+<polyline points="83.55,191.47 84.75,194.59 86.06,197.66 87.49,200.69 89.02,203.66 90.66,206.58 92.41,209.43 94.26,212.22 96.20,214.94 98.25,217.58 100.39,220.16 102.62,222.65 104.95,225.05 107.35,227.38 109.84,229.61 112.42,231.75 115.06,233.80 117.78,235.74 120.57,237.59 123.42,239.34 126.34,240.98 129.31,242.51 132.34,243.94" stroke="#1d1d1d" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="132.34" y1="243.94" x2="131.86" y2="243.74" stroke="#1d1d1d" stroke-width="1.6" stroke-linecap="round"/>
+<polygon points="138.53,246.45 129.54,246.58 132.17,240.09" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="170.00" y="274.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="170.00" dy="0.00">turn the button until its shoulder drops into the hole</tspan></text>
+<text x="170.00" y="40.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="170.00" dy="0.00">Seen from outside the lid</tspan></text>
+<text x="660.00" y="40.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="660.00" dy="0.00">Side on</tspan></text>
+<rect x="560.00" y="150.00" width="200.00" height="14.00" rx="0" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<text x="770.00" y="162.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="770.00" dy="0.00">lid</tspan></text>
+<path d="M 620 122 Q 660 100 700 122" stroke="#1d1d1d" stroke-width="1.6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="610.00" y="122.00" width="100.00" height="28.00" rx="3" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<rect x="632.00" y="164.00" width="56.00" height="100.00" rx="0" stroke="#1d1d1d" stroke-width="1.2" fill="#ffffff"/>
+<rect x="615.00" y="200.00" width="90.00" height="8.00" rx="0" stroke="#d9480f" stroke-width="1.6" fill="#fde3d4"/>
+<rect x="618.00" y="220.00" width="84.00" height="14.00" rx="0" stroke="#d9480f" stroke-width="1.6" fill="#fde3d4"/>
+<line x1="730.00" y1="260.00" x2="730.00" y2="221.20" stroke="#d9480f" stroke-width="2" stroke-linecap="round"/>
+<polygon points="730.00,214.00 733.50,222.29 726.50,222.29" stroke="#d9480f" stroke-width="1" fill="#d9480f" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="705.00" cy="204.00" r="2.60" stroke="#d9480f" stroke-width="1" fill="#d9480f"/>
+<line x1="705.00" y1="204.00" x2="790.00" y2="196.00" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<text x="794.00" y="200.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="start" font-weight="normal"><tspan x="794.00" dy="0.00">washer</tspan></text>
+<circle cx="702.00" cy="227.00" r="2.60" stroke="#d9480f" stroke-width="1" fill="#d9480f"/>
+<line x1="702.00" y1="227.00" x2="790.00" y2="232.00" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<text x="794.00" y="236.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="start" font-weight="normal"><tspan x="794.00" dy="0.00">nut: finger tight,</tspan><tspan x="794.00" dy="15.00">then a quarter turn</tspan></text>
+</g>
+</svg>

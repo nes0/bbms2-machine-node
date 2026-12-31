@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340">
+<rect width="880" height="340" fill="#ffffff"/>
+<rect x="60.00" y="120.00" width="330.00" height="40.00" rx="0" stroke="#1d1d1d" stroke-width="1.8" fill="#efefef"/>
+<text x="80.00" y="145.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="80.00" dy="0.00">lid</tspan></text>
+<polygon points="390.00,120.00 418.00,120.00 418.00,126.00 404.00,126.00 404.00,140.00 418.00,140.00 418.00,172.00 350.00,172.00 350.00,160.00 390.00,160.00" stroke="#d9480f" stroke-width="2" fill="#fde3d4" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="404.00" y="126.00" width="420.00" height="14.00" rx="0" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<text x="640.00" y="137.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="640.00" dy="0.00">polycarbonate lens</tspan></text>
+<rect x="300.00" y="176.00" width="524.00" height="26.00" rx="0" stroke="#a0a0a0" stroke-width="1.2" fill="#efefef"/>
+<text x="640.00" y="194.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="640.00" dy="0.00">display glass</tspan></text>
+<line x1="250.00" y1="168.00" x2="250.00" y2="165.60" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="250.00,160.00 252.73,166.45 247.27,166.45" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="250.00" y1="168.00" x2="250.00" y2="170.40" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="250.00,176.00 247.27,169.55 252.73,169.55" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="240.00" y="172.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="end" font-weight="normal"><tspan x="240.00" dy="0.00">0.8 mm</tspan></text>
+<line x1="240.00" y1="160.00" x2="300.00" y2="160.00" stroke="#a0a0a0" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="3 3"/>
+<line x1="240.00" y1="176.00" x2="300.00" y2="176.00" stroke="#a0a0a0" stroke-width="0.8" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="372.00" cy="168.00" r="2.60" stroke="#d9480f" stroke-width="1" fill="#d9480f"/>
+<line x1="372.00" y1="168.00" x2="300.00" y2="270.00" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<text x="296.00" y="274.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="end" font-weight="normal"><tspan x="296.00" dy="0.00">TPU seal: its lip must be thinner than the gap,</tspan><tspan x="296.00" dy="15.00">so it doesn&#x27;t press on the display</tspan></text>
+<circle cx="410.00" cy="123.00" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="410.00" y1="123.00" x2="470.00" y2="60.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="474.00" y="64.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="474.00" dy="0.00">flush with the outside</tspan></text>
+<line x1="700.00" y1="300.00" x2="700.00" y2="217.20" stroke="#d9480f" stroke-width="2.2" stroke-linecap="round"/>
+<polygon points="700.00,210.00 703.50,218.29 696.50,218.29" stroke="#d9480f" stroke-width="1" fill="#d9480f" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="690.00" y="292.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="end" font-weight="normal"><tspan x="690.00" dy="0.00">fitted from inside the lid</tspan></text>
+<text x="60.00" y="40.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="60.00" dy="0.00">OUTSIDE</tspan></text>
+<text x="60.00" y="300.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="60.00" dy="0.00">INSIDE</tspan></text>
+</svg>

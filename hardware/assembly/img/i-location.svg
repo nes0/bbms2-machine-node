@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440">
+<rect width="900" height="440" fill="#ffffff"/>
+<rect x="250.00" y="300.00" width="300.00" height="110.00" rx="0" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<text x="400.00" y="362.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="400.00" dy="0.00">stand</tspan></text>
+<rect x="270.00" y="120.00" width="260.00" height="180.00" rx="0" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<rect x="300.00" y="150.00" width="150.00" height="110.00" rx="0" stroke="#a0a0a0" stroke-width="1.2" fill="#efefef"/>
+<text x="375.00" y="210.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="375.00" dy="0.00">work area:</tspan><tspan x="375.00" dy="14.38">swarf, coolant, dust</tspan></text>
+<rect x="470.00" y="150.00" width="40.00" height="60.00" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="none"/>
+<circle cx="490.00" cy="170.00" r="8.00" stroke="#1d1d1d" stroke-width="1.2" fill="none"/>
+<text x="490.00" y="228.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="490.00" dy="0.00">controls</tspan></text>
+<line x1="150.00" y1="410.00" x2="750.00" y2="410.00" stroke="#a0a0a0" stroke-width="1.4" stroke-linecap="round"/>
+<rect x="560.00" y="150.00" width="50.00" height="34.00" rx="4" stroke="#d9480f" stroke-width="2.2" fill="#fde3d4"/>
+<polyline points="577.00,135.00 582.60,141.40 593.80,127.80" stroke="#d9480f" stroke-width="3.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="625.00" y="160.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#d9480f" text-anchor="start" font-weight="normal"><tspan x="625.00" dy="0.00">beside the controls, at hand</tspan><tspan x="625.00" dy="15.62">height, on a rigid panel</tspan></text>
+<rect x="140.00" y="100.00" width="50.00" height="34.00" rx="4" stroke="#d9480f" stroke-width="2.2" fill="#fde3d4"/>
+<polyline points="157.00,85.00 162.60,91.40 173.80,77.80" stroke="#d9480f" stroke-width="3.2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="130.00" y="160.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#d9480f" text-anchor="middle" font-weight="normal"><tspan x="130.00" dy="0.00">or on the wall or bench</tspan><tspan x="130.00" dy="15.62">beside the operator</tspan></text>
+<rect x="330.00" y="170.00" width="40.00" height="28.00" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="none" stroke-dasharray="4 3"/>
+<line x1="343.60" y1="153.60" x2="356.40" y2="166.40" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="343.60" y1="166.40" x2="356.40" y2="153.60" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<rect x="270.00" y="350.00" width="40.00" height="28.00" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="none" stroke-dasharray="4 3"/>
+<line x1="233.60" y1="357.60" x2="246.40" y2="370.40" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<line x1="233.60" y1="370.40" x2="246.40" y2="357.60" stroke="#1d1d1d" stroke-width="3" stroke-linecap="round"/>
+<text x="130.00" y="300.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="130.00" dy="0.00">not in the work area,</tspan><tspan x="130.00" dy="15.62">nor low down by the floor,</tspan><tspan x="130.00" dy="15.62">nor on anything that moves</tspan></text>
+</svg>

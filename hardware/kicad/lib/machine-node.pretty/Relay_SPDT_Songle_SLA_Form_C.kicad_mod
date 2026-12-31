@@ -1,0 +1,233 @@
+(footprint "Relay_SPDT_Songle_SLA_Form_C"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Songle SLA series relay, SPDT (form C), 16/20/30 A 250 VAC, 27.6 x 32 mm body. Pads numbered as KiCad's SANYOU_SRD symbols: 1 COM (two pins), 2 and 5 coil, 3 NO, 4 NC. Same pins as KiCad's Relay_SPDT_RAYEX-L90 (the same relay type), numbered for the SRD symbol. From reference/datasheets/relay-30a.pdf; body outline's steps scaled from the drawing")
+	(tags "relay Songle SLA Rayex L90 T90 SPDT form C 30A")
+	(property "Reference" "REF**"
+		(at 9.4 -14.3 0)
+		(layer "F.SilkS")
+		(uuid "c4ab7d54-722f-4376-b975-d959a6dafe66")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Relay_SPDT_Songle_SLA_Form_C"
+		(at 9.4 21 0)
+		(layer "F.Fab")
+		(uuid "8c4dff9e-10ae-49ff-9b54-d969068f79c0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32280def-b31e-43aa-aba9-8f7b9e81a93a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Songle SLA series relay, SPDT (form C), 16/20/30 A 250 VAC, 27.6 x 32 mm body. Pads numbered as KiCad's SANYOU_SRD symbols: 1 COM (two pins), 2 and 5 coil, 3 NO, 4 NC. Same pins as KiCad's Relay_SPDT_RAYEX-L90 (the same relay type), numbered for the SRD symbol. From reference/datasheets/relay-30a.pdf; body outline's steps scaled from the drawing"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "efc23ff8-245d-4991-945c-07e73af72eec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_poly
+		(pts
+			(xy -4.95 0) (xy -5.6 -0.5) (xy -5.6 0.5)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "11a33b63-d152-431f-8460-c13502bcf3ff")
+	)
+	(fp_poly
+		(pts
+			(xy -4.52 -12.92) (xy 23.32 -12.92) (xy 23.32 0.02) (xy 18.12 0.02) (xy 18.12 19.32) (xy -1.92 19.32)
+			(xy -1.92 5.12) (xy -4.52 5.12)
+		)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1793363f-a5b0-47f3-938a-b5c3a088c21a")
+	)
+	(fp_poly
+		(pts
+			(xy -4.65 -13.05) (xy 23.45 -13.05) (xy 23.45 0.15) (xy 18.25 0.15) (xy 18.25 19.45) (xy -2.05 19.45)
+			(xy -2.05 5.25) (xy -4.65 5.25)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "84661043-4150-4397-bb6f-57a16c7702f6")
+	)
+	(fp_poly
+		(pts
+			(xy -4.4 -12.8) (xy 23.2 -12.8) (xy 23.2 -0.1) (xy 18 -0.1) (xy 18 19.2) (xy -1.8 19.2) (xy -1.8 5)
+			(xy -4.4 5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a6fde6bf-fab5-4966-9f97-c405a2093ddb")
+	)
+	(fp_text user "coil"
+		(at 14 11 0)
+		(layer "F.Fab")
+		(uuid "0f8b79ff-d081-4e60-a67b-7c68590d5257")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "NO"
+		(at 17.8 -4.9 0)
+		(layer "F.Fab")
+		(uuid "36f71fcd-d451-4e9b-8fb0-be4cafb3fd29")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "COM"
+		(at 0 -2.4 0)
+		(layer "F.Fab")
+		(uuid "45da38bb-b097-4b4e-9191-74d178430a9f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "coil"
+		(at 3.8 11 0)
+		(layer "F.Fab")
+		(uuid "6a2eeeaf-a22a-4451-8edb-5faf86d37185")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "NC"
+		(at 17.8 -12.5 0)
+		(layer "F.Fab")
+		(uuid "bd79aea0-e348-4eae-8a27-a071dc1f0371")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 9.4 6 0)
+		(layer "F.Fab")
+		(uuid "c3972839-f661-4319-823c-2719d7acb816")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "COM"
+		(at 8.9 12.8 0)
+		(layer "F.Fab")
+		(uuid "e8cbbbe4-7bae-4dff-a53b-af9bad359b2c")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 3.5 3.5)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.25)
+		(uuid "ea15707b-c298-4af1-967b-9cecc27f3562")
+	)
+	(pad "1" thru_hole circle
+		(at 8.9 15.2)
+		(size 3.5 3.5)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "90cd71f6-454e-4697-8968-26578cc469f7")
+	)
+	(pad "2" thru_hole circle
+		(at 14 12.7)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b67e021d-b053-4bfc-b70a-636e56882ca4")
+	)
+	(pad "3" thru_hole circle
+		(at 17.8 -2.5)
+		(size 3.5 3.5)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "251b02d7-558a-44a5-8104-b020413b3e4c")
+	)
+	(pad "4" thru_hole circle
+		(at 17.8 -10.1)
+		(size 3.5 3.5)
+		(drill 2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "6c37a237-0007-4a38-bc8a-6b18b36a684c")
+	)
+	(pad "5" thru_hole circle
+		(at 3.8 12.7)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d94b4716-4c17-42fe-b233-dfb9defe37be")
+	)
+	(embedded_fonts no)
+)

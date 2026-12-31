@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="330" viewBox="0 0 880 330">
+<rect width="880" height="330" fill="#ffffff"/>
+<rect x="394.00" y="40.00" width="12.00" height="110.00" rx="0" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<rect x="394.00" y="210.00" width="12.00" height="80.00" rx="0" stroke="#1d1d1d" stroke-width="1.6" fill="#efefef"/>
+<text x="400.00" y="30.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="400.00" dy="0.00">box wall</tspan></text>
+<rect x="280.00" y="140.00" width="60.00" height="80.00" rx="10" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<rect x="340.00" y="130.00" width="54.00" height="100.00" rx="0" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<rect x="406.00" y="150.00" width="70.00" height="60.00" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<rect x="406.00" y="126.00" width="18.00" height="108.00" rx="0" stroke="#d9480f" stroke-width="2" fill="#fde3d4"/>
+<text x="415.00" y="254.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#d9480f" text-anchor="middle" font-weight="normal"><tspan x="415.00" dy="0.00">locknut</tspan></text>
+<rect x="140.00" y="168.00" width="420.00" height="24.00" rx="10" stroke="#1d1d1d" stroke-width="1.6" fill="#ffffff"/>
+<line x1="560.00" y1="172.00" x2="630.00" y2="152.00" stroke="#a0a0a0" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="560.00" y1="180.00" x2="630.00" y2="180.00" stroke="#a0a0a0" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="560.00" y1="188.00" x2="630.00" y2="208.00" stroke="#a0a0a0" stroke-width="2.5" stroke-linecap="round"/>
+<text x="200.00" y="162.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="200.00" dy="0.00">supply lead</tspan></text>
+<circle cx="290.00" cy="150.00" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="290.00" y1="150.00" x2="210.00" y2="80.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="206.00" y="84.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="end" font-weight="normal"><tspan x="206.00" dy="0.00">dome nut: tighten until</tspan><tspan x="206.00" dy="15.00">it grips the outer sheath</tspan></text>
+<polygon points="406.00,40.00 440.00,40.00 406.00,100.00" stroke="#a0a0a0" stroke-width="1.2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<polygon points="406.00,40.00 422.00,40.00 406.00,70.00" stroke="#1d1d1d" stroke-width="1.4" fill="#efefef" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="430.00" cy="55.00" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="430.00" y1="55.00" x2="520.00" y2="60.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="524.00" y="64.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="524.00" dy="0.00">the rib beside the entry: pare it back</tspan><tspan x="524.00" dy="15.00">(dashed) so the locknut sits flat</tspan></text>
+<text x="140.00" y="310.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="140.00" dy="0.00">OUTSIDE</tspan></text>
+<text x="560.00" y="310.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="start" font-weight="normal"><tspan x="560.00" dy="0.00">INSIDE: the outer sheath ends 10 mm or so in</tspan></text>
+</svg>

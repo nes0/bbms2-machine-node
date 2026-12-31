@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="240" viewBox="0 0 880 240">
+<rect width="880" height="240" fill="#ffffff"/>
+<rect x="120.00" y="98.00" width="656.00" height="44.00" rx="3" stroke="#1d1d1d" stroke-width="1.8" fill="#efefef"/>
+<rect x="151.00" y="111.00" width="18.00" height="18.00" rx="0" stroke="#d9480f" stroke-width="2" fill="none"/>
+<circle cx="160.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="160.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="160.00" dy="0.00">BUSY</tspan></text>
+<text x="160.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="160.00" dy="0.00">VT</tspan></text>
+<text x="160.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="160.00" dy="0.00">violet</tspan></text>
+<circle cx="242.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="242.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="242.00" dy="0.00">RES</tspan></text>
+<text x="242.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="242.00" dy="0.00">OG</tspan></text>
+<text x="242.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="242.00" dy="0.00">orange</tspan></text>
+<circle cx="324.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="324.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="324.00" dy="0.00">DC</tspan></text>
+<text x="324.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="324.00" dy="0.00">WH</tspan></text>
+<text x="324.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="324.00" dy="0.00">white</tspan></text>
+<circle cx="406.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="406.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="406.00" dy="0.00">CS</tspan></text>
+<text x="406.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="406.00" dy="0.00">BU</tspan></text>
+<text x="406.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="406.00" dy="0.00">blue</tspan></text>
+<circle cx="488.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="488.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="488.00" dy="0.00">SCL</tspan></text>
+<text x="488.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="488.00" dy="0.00">GN</tspan></text>
+<text x="488.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="488.00" dy="0.00">green</tspan></text>
+<circle cx="570.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="570.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="570.00" dy="0.00">SDA</tspan></text>
+<text x="570.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="570.00" dy="0.00">YE</tspan></text>
+<text x="570.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="570.00" dy="0.00">yellow</tspan></text>
+<circle cx="652.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="652.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="652.00" dy="0.00">GND</tspan></text>
+<text x="652.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="652.00" dy="0.00">BK</tspan></text>
+<text x="652.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="652.00" dy="0.00">black</tspan></text>
+<circle cx="734.00" cy="120.00" r="6.00" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="734.00" y="84.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="bold"><tspan x="734.00" dy="0.00">VCC</tspan></text>
+<text x="734.00" y="166.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="14" fill="#d9480f" text-anchor="middle" font-weight="bold"><tspan x="734.00" dy="0.00">RD</tspan></text>
+<text x="734.00" y="184.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="734.00" dy="0.00">red</tspan></text>
+<text x="100.00" y="125.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="end" font-weight="normal"><tspan x="100.00" dy="0.00">pin 1 ←</tspan></text>
+<text x="100.00" y="89.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="end" font-weight="normal"><tspan x="100.00" dy="0.00">on the display</tspan></text>
+<text x="100.00" y="171.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="end" font-weight="normal"><tspan x="100.00" dy="0.00">on the board</tspan></text>
+<text x="100.00" y="189.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="end" font-weight="normal"><tspan x="100.00" dy="0.00">wire colour</tspan></text>
+<text x="440.00" y="30.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="440.00" dy="0.00">J4, from its square pin 1 at the left-hand end of the board</tspan></text>
+</svg>

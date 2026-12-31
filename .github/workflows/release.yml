@@ -1,9 +1,9 @@
-# Publishes a firmware release: dist/reader-<version>.zip, attached to a GitHub release tagged v<version>.
-# The version is the one in app/version.py, and must be higher than every release so far.
+# Publishes a firmware release: firmware/dist/reader-<version>.zip, attached to a GitHub release tagged v<version>.
+# The version is the one in firmware/app/version.py, and must be higher than every release so far.
 #
 # Two ways to start it:
 #   - Actions > Release > Run workflow, on the main branch. It makes the tag.
-#   - Push a tag yourself: git tag v1.2.0 && git push origin v1.2.0. The tag must match app/version.py.
+#   - Push a tag yourself: git tag v1.2.0 && git push origin v1.2.0. The tag must match firmware/app/version.py.
 name: Release
 
 on:
@@ -25,6 +25,9 @@ jobs:
     env:
       TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
       GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        working-directory: firmware
     steps:
       - name: Releases are made from the main branch
         if: github.ref_type == 'branch' && github.ref_name != github.event.repository.default_branch

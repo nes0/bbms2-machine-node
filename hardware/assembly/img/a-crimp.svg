@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560">
+<rect width="920" height="560" fill="#ffffff"/>
+<text x="40.00" y="40.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="40.00" dy="0.00">1  Strip 2 to 2.5 mm</tspan></text>
+<rect x="60.00" y="96.00" width="26.00" height="8.00" rx="0" stroke="#d9480f" stroke-width="1.4" fill="#fde3d4"/>
+<rect x="86.00" y="92.00" width="170.00" height="16.00" rx="4" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<line x1="73.00" y1="72.00" x2="65.60" y2="72.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="60.00,72.00 66.45,69.27 66.45,74.73" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="73.00" y1="72.00" x2="80.40" y2="72.00" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<polygon points="86.00,72.00 79.55,74.73 79.55,69.27" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="73.00" y="88.20" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="73.00" dy="0.00"></tspan></text>
+<text x="73.00" y="64.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="73.00" dy="0.00">2.5 mm</tspan></text>
+<text x="480.00" y="40.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="480.00" dy="0.00">2  Lay it in: bare wire in the wire wings,</tspan><tspan x="480.00" dy="16.25">    insulation in the insulation wings</tspan></text>
+<rect x="480.00" y="96.00" width="90.00" height="28.00" rx="3" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<line x1="570.00" y1="120.00" x2="592.00" y2="120.00" stroke="#1d1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<polyline points="592.00,86.00 592.00,122.00 628.00,122.00 628.00,86.00" stroke="#1d1d1d" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="610.00" y="144.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="610.00" dy="0.00">wire wings</tspan></text>
+<polyline points="640.00,86.00 640.00,122.00 680.00,122.00 680.00,86.00" stroke="#1d1d1d" stroke-width="1.8" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="660.00" y="162.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="660.00" dy="0.00">insulation wings</tspan></text>
+<rect x="596.00" y="106.00" width="30.00" height="8.00" rx="0" stroke="#d9480f" stroke-width="1.4" fill="#fde3d4"/>
+<rect x="626.00" y="102.00" width="150.00" height="16.00" rx="4" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<text x="40.00" y="250.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="40.00" dy="0.00">3  Crimp: the tool&#x27;s smaller jaw on the wire</tspan><tspan x="40.00" dy="16.25">    wings, the larger on the insulation wings</tspan></text>
+<rect x="40.00" y="316.00" width="90.00" height="28.00" rx="3" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<line x1="130.00" y1="340.00" x2="152.00" y2="340.00" stroke="#1d1d1d" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="152.00" y="319.00" width="36.00" height="22.00" rx="6" stroke="#d9480f" stroke-width="2" fill="#fde3d4"/>
+<rect x="200.00" y="319.00" width="40.00" height="22.00" rx="6" stroke="#d9480f" stroke-width="2" fill="#fde3d4"/>
+<rect x="156.00" y="326.00" width="30.00" height="8.00" rx="0" stroke="#d9480f" stroke-width="1.4" fill="#fde3d4"/>
+<rect x="186.00" y="322.00" width="160.00" height="16.00" rx="4" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<text x="480.00" y="250.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="480.00" dy="0.00">4  Push it into the housing, wings first side</tspan><tspan x="480.00" dy="16.25">    down, until it clicks. Tug it: it stays</tspan></text>
+<rect x="500.00" y="300.00" width="130.00" height="60.00" rx="3" stroke="#1d1d1d" stroke-width="1.8" fill="#efefef"/>
+<rect x="540.00" y="300.00" width="24.00" height="10.00" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="#ffffff"/>
+<text x="552.00" y="292.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="11" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="552.00" dy="0.00">latch</tspan></text>
+<rect x="630.00" y="322.00" width="190.00" height="16.00" rx="4" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<line x1="830.00" y1="380.00" x2="707.20" y2="380.00" stroke="#d9480f" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="700.00,380.00 708.29,376.50 708.29,383.50" stroke="#d9480f" stroke-width="1" fill="#d9480f" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="40.00" y="450.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="40.00" dy="0.00">Dupont-style 2.54 mm crimp sockets and 1 x 2 housings, with a crimp tool for them.</tspan></text>
+<text x="40.00" y="472.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="40.00" dy="0.00">Practise on spare wire first: a good crimp can&#x27;t be pulled off by hand, and no strands stick out.</tspan></text>
+</svg>

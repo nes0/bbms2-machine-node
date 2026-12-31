@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="250" viewBox="0 0 820 250">
+<rect width="820" height="250" fill="#ffffff"/>
+<circle cx="140.00" cy="125.00" r="95.00" stroke="#1d1d1d" stroke-width="1.8" fill="#ffffff"/>
+<circle cx="140.00" cy="125.00" r="70.00" stroke="#a0a0a0" stroke-width="1.2" fill="#efefef"/>
+<circle cx="150.00" cy="105.00" r="6.00" stroke="#1d1d1d" stroke-width="1" fill="#a0a0a0"/>
+<circle cx="210.00" cy="175.00" r="6.00" stroke="#1d1d1d" stroke-width="1" fill="#a0a0a0"/>
+<path d="M 150 105 C 260 95 380 120 600 120" stroke="#1d1d1d" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 210 175 C 280 165 380 132 600 132" stroke="#1d1d1d" stroke-width="2.4" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="600.00" y="108.00" width="44.00" height="36.00" rx="2" stroke="#d9480f" stroke-width="1.8" fill="#fde3d4"/>
+<text x="622.00" y="170.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#d9480f" text-anchor="middle" font-weight="normal"><tspan x="622.00" dy="0.00">2-way plug</tspan></text>
+<text x="140.00" y="240.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="140.00" dy="0.00">27 mm disc: glued in by its rim only</tspan></text>
+<text x="400.00" y="90.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="400.00" dy="0.00">trim the wires to length, then crimp</tspan></text>
+</svg>

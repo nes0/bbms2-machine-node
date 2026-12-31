@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="500" viewBox="0 0 940 500">
+<rect width="940" height="500" fill="#ffffff"/>
+<rect x="40.00" y="50.00" width="598.00" height="391.00" rx="34.5" stroke="#1d1d1d" stroke-width="2" fill="#ffffff"/>
+<rect x="67.60" y="77.60" width="111.78" height="84.18" rx="0" stroke="#a0a0a0" stroke-width="1.2" fill="none" stroke-dasharray="5 4"/>
+<rect x="116.82" y="282.76" width="232.76" height="118.22" rx="4" stroke="#d9480f" stroke-width="2.2" fill="#fde3d4"/>
+<rect x="183.06" y="129.58" width="20.24" height="15.64" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="none"/>
+<rect x="183.06" y="106.58" width="20.24" height="15.64" rx="0" stroke="#1d1d1d" stroke-width="1.4" fill="none"/>
+<circle cx="575.44" cy="374.30" r="40.25" stroke="#1d1d1d" stroke-width="1.8" fill="none"/>
+<circle cx="575.44" cy="374.30" r="27.14" stroke="#1d1d1d" stroke-width="1.2" fill="none"/>
+<circle cx="615.69" cy="374.30" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="615.69" y1="374.30" x2="678.00" y2="374.30" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="682.00" y="378.85" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="682.00" dy="0.00">Stop: red</tspan></text>
+<circle cx="575.44" cy="282.30" r="40.25" stroke="#1d1d1d" stroke-width="1.8" fill="none"/>
+<circle cx="575.44" cy="282.30" r="27.14" stroke="#1d1d1d" stroke-width="1.2" fill="none"/>
+<circle cx="615.69" cy="282.30" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="615.69" y1="282.30" x2="678.00" y2="282.30" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="682.00" y="286.85" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="682.00" dy="0.00">Fault: blue</tspan></text>
+<circle cx="348.20" cy="369.70" r="2.60" stroke="#d9480f" stroke-width="1" fill="#d9480f"/>
+<line x1="348.20" y1="369.70" x2="678.00" y2="417.10" stroke="#d9480f" stroke-width="1.1" stroke-linecap="round"/>
+<text x="682.00" y="421.65" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#d9480f" text-anchor="start" font-weight="normal"><tspan x="682.00" dy="0.00">Display window: lens and seal</tspan></text>
+<circle cx="203.30" cy="125.90" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="203.30" y1="125.90" x2="678.00" y2="65.90" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="682.00" y="70.45" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="682.00" dy="0.00">Light pipes: relay (front), power</tspan></text>
+<circle cx="123.72" cy="93.70" r="2.60" stroke="#1d1d1d" stroke-width="1" fill="#1d1d1d"/>
+<line x1="123.72" y1="93.70" x2="678.00" y2="25.90" stroke="#1d1d1d" stroke-width="1.1" stroke-linecap="round"/>
+<text x="682.00" y="30.45" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="13" fill="#1d1d1d" text-anchor="start" font-weight="normal"><tspan x="682.00" dy="0.00">Label recess: tap the fob here</tspan></text>
+<text x="339.00" y="471.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12" fill="#a0a0a0" text-anchor="middle" font-weight="normal"><tspan x="339.00" dy="0.00">FRONT</tspan></text>
+<text x="339.00" y="36.00" font-family="Helvetica, Arial, Liberation Sans, DejaVu Sans, sans-serif" font-size="12.5" fill="#1d1d1d" text-anchor="middle" font-weight="normal"><tspan x="339.00" dy="0.00">The lid from outside: front edge at the bottom</tspan></text>
+</svg>
