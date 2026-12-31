@@ -225,7 +225,7 @@ nobody can tap in without BBMS.
 | `app/flash.py`, `app/config.py` | what's kept through a power cut; settings |
 | `app/epaper213.py`, `app/display_base.py` | e-paper driver |
 | `app/__main__.py`, `app/simulation/` | the terminal simulation |
-| `app/font/packed_*.py` | the two fonts the reader uses, made by `uv run process_fonts.py` from `font/ari/` |
+| `app/font/packed_*.py` | the two fonts the reader uses, made by `uv run process_fonts.py` from `font/pixel-operator/` (Pixel Operator, CC0: public domain) |
 | `build.py` | compiling the firmware for the reader; used by the two scripts below |
 | `deploy_app.py`, `pyboard.py` | uploading to the reader over USB |
 | `sweep_sounder.py` | playing a sweep of notes on the reader's sounder, to find its loudest |

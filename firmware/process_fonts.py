@@ -19,45 +19,39 @@ build_dir = Path("app") / "font"
 build_dir.mkdir(exist_ok=True)
 
 
-def render_font_ttb_ltr(ttf_path: Path, font_size: int, padding: int = 1):
+def render_font_ttb_ltr(ttf_path: Path, font_size: int):
+    """
+    Each glyph as columns of bytes. The fonts are pixel fonts, drawn on a grid of whole pixels at font_size: at that
+    size, and without anti-aliasing (an image of mode "1"), every pixel comes out as it was drawn. Each glyph is as
+    wide as its advance, so the font's own spacing between letters is kept.
+    """
     font = ImageFont.truetype(ttf_path, font_size)
 
-    # Determine max glyph height
     ascent, descent = font.getmetrics()
-    height = ascent + descent
-    rows = height + padding * 2
+    rows = ascent + descent
     rows_bytes = math.ceil(rows / 8)
 
     font_table = {}
 
     for ch in [chr(code) for code in range(FIRST_CHAR, LAST_CHAR + 1)] + list(EXTRA_CHARS):
-        # Measure glyph
-        bbox = font.getbbox(ch)
-        if bbox is None:
-            continue
+        advance = font.getlength(ch)
+        if advance != int(advance):
+            raise ValueError(f"{ttf_path} at {font_size} px: {ch!r} is {advance} px wide, not whole pixels")
+        cols = int(advance)
+        left, top, right, bottom = font.getbbox(ch)
+        if left < 0 or top < 0 or right > cols or bottom > rows:
+            raise ValueError(f"{ttf_path} at {font_size} px: {ch!r} has ink outside its {cols} x {rows} px cell")
 
-        w = bbox[2] - bbox[0]
-        cols = w + padding * 2
-
-        # Create 1-bit image
-        img = Image.new("1", (cols, rows), 1)
-        draw = ImageDraw.Draw(img)
-
-        draw.text((padding - bbox[0], padding), ch, font=font, fill=0)
-
+        img = Image.new("1", (max(cols, 1), rows), 1)
+        ImageDraw.Draw(img).text((0, 0), ch, font=font, fill=0)
         pixels = img.load()
 
         glyph = []
-
         for x in range(cols):
             col_bytes = bytearray(rows_bytes).replace(b"\x00", b"\xff")
-
             for y in range(rows):
                 if pixels[x, y] == 0:
-                    byte_index = y // 8
-                    bit_index = 7 - (y % 8)
-                    col_bytes[byte_index] &= ~(1 << bit_index)
-
+                    col_bytes[y // 8] &= ~(1 << (7 - y % 8))
             glyph.append(col_bytes)
 
         font_table[ch] = glyph
@@ -80,7 +74,7 @@ def render_font_ttb_ltr(ttf_path: Path, font_size: int, padding: int = 1):
 
 
 def create_font_file(name, source_path, size):
-    font_table, height_px, height_bytes = render_font_ttb_ltr(source_path, font_size=size, padding=0)
+    font_table, height_px, height_bytes = render_font_ttb_ltr(source_path, font_size=size)
     create_packed_file(name, font_table, height_bytes)
 
 
@@ -112,10 +106,11 @@ def path_to_module_name(path: Path):
 
 
 if __name__ == "__main__":
-    # The fonts the reader program draws with (app/screen.py).
+    # The fonts the reader program draws with (app/screen.py): Pixel Operator (CC0, font/pixel-operator/LICENSE.txt),
+    # at 16 px, the size it is drawn for.
     manifest = [
-        ("ari/ari-w9500-condensed-display.ttf", 16),
-        ("ari/ari-w9500-bold.ttf", 16),
+        ("pixel-operator/PixelOperator-Bold.ttf", 16),
+        ("pixel-operator/PixelOperator.ttf", 16),
     ]
 
     for filename, size in manifest:
