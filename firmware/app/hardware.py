@@ -17,10 +17,12 @@ WIFI_RETRY_MS = 30000
 ZERO_SETTLE_MS = 5000  # after the relay opens, the current sensor's filter takes a few seconds to fall to zero
 
 # What the sounder plays: (frequency in Hz, milliseconds) for each note. The reader does nothing else
-# while one plays, so they are short.
-CHIRP_FOB = ((2700, 60),)  # a fob has been read
-CHIRP_ON = ((1800, 70), (2700, 100))  # the machine has been switched on: rising
-CHIRP_OFF = ((2700, 70), (1800, 100))  # and off: falling
+# while one plays, so they are short. The 27 mm disc is loudest at 2880 Hz, free or in its frame (found with
+# sweep_sounder.py), and quieter away from it, so the notes stay close: the pairs are a minor third apart.
+LOUDEST = 2880
+CHIRP_FOB = ((LOUDEST, 60),)  # a fob has been read
+CHIRP_ON = ((2400, 70), (LOUDEST, 100))  # the machine has been switched on: rising
+CHIRP_OFF = ((LOUDEST, 70), (2400, 100))  # and off: falling
 
 
 class Button:

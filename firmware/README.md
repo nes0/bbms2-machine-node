@@ -35,7 +35,9 @@ falling ones when it's switched off. The pin gives a square wave of about 2 to 3
 without its own oscillator (a bare piezo disc, or a "passive" buzzer). A piezo can go straight on the pin, with
 100 Ω or so in series; a magnetic buzzer takes more current than the pin can give and needs a transistor. A
 buzzer with its own oscillator will sound too, but all its notes are the same pitch. The reader does nothing
-else for the tenth of a second or so that the notes take.
+else for the tenth of a second or so that the notes take. A piezo disc is loudest near its resonance, which
+depends on how it's held: `uv run sweep_sounder.py` plays a sweep of notes over USB to find it, and the notes
+are `CHIRP_*` at the top of `app/hardware.py`.
 
 **Current sensor.** A current transformer on the machine's supply feeds an op-amp rectifier and filter, which
 gives the pin a steady voltage: about 0.32 V with the machine off, rising by about 61 mV for each amp. The
@@ -221,6 +223,7 @@ nobody can tap in without BBMS.
 | `app/font/packed_*.py` | the two fonts the reader uses, made by `uv run process_fonts.py` from `font/ari/` |
 | `build.py` | compiling the firmware for the reader; used by the two scripts below |
 | `deploy_app.py`, `pyboard.py` | uploading to the reader over USB |
+| `sweep_sounder.py` | playing a sweep of notes on the reader's sounder, to find its loudest |
 | `make_release.py` | building a release to upload to BBMS |
 | `release_check.py` | the check that the version has moved on since the last release |
 | `../.github/workflows/` | CI (lint, tests, a build) and the Release job |
