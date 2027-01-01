@@ -62,7 +62,7 @@ Reply, 200:
   If BBMS can't be reached, the reader waits for check-in to get through, as it does for everything else.
 
 Meanwhile the reader's screen shows the settings being tried, under a SOUNDER badge ("3150 Hz", "Volume 80%"),
-changed at most every 5 seconds because the e-paper is slow. Taps and the Stop button work as usual.
+changed at most every 2 seconds because the e-paper is slow. Taps and the Stop button work as usual.
 
 ## What BBMS needs
 

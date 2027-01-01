@@ -11,6 +11,7 @@ import unittest
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "app"))
 sys.path.insert(0, os.path.dirname(__file__))
 
+import reader  # noqa: E402
 import sounder  # noqa: E402
 from bbms_api import Result  # noqa: E402
 from test_offline import SAM, FakeBbms, ReaderCase  # noqa: E402
@@ -111,6 +112,25 @@ class Tuning(ReaderCase):
         self.assertEqual(len(self.bbms.reports), count)
         self.assertEqual(self.hw.sound, (3300, 70))
         self.assertNotEqual(self.screen.view[0], "sounder")
+
+    def test_the_tuning_screen_changes_with_partial_updates(self):
+        updates = self.hw.epd.updates
+        self.bbms.start_tuning()
+        self.tap(SAM)
+        self.run_for(12)  # the refusal's message, then the tuning screen
+        self.assertEqual(self.screen.view[0], "sounder")
+        self.assertEqual(updates[-1], "full")  # coming from another screen
+        del updates[:]
+        for play_id in range(2, 2 + reader.PARTIAL_UPDATES + 5):
+            self.bbms.trial.update(frequency_hz=3000 + play_id * 10, play_id=play_id)
+            self.run_for(6)
+        self.assertEqual(updates[:2], ["keep", "partial"])  # the old frame given before each partial update
+        self.assertEqual(updates[2 * reader.PARTIAL_UPDATES], "full")  # and a full one now and then
+        self.assertEqual(updates.count("keep"), updates.count("partial"))
+        self.bbms.save(3300, 70)
+        self.run_for(3)
+        self.assertNotEqual(self.screen.view[0], "sounder")
+        self.assertEqual(updates[-1], "full")
 
     def test_a_bbms_without_tuning_ends_it(self):
         self.bbms.start_tuning()

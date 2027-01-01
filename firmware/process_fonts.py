@@ -15,46 +15,56 @@ LAST_CHAR = 126
 # The fonts also carry these, after the ASCII characters.
 EXTRA_CHARS = "£"
 
+CHARACTERS = [chr(code) for code in range(FIRST_CHAR, LAST_CHAR + 1)] + list(EXTRA_CHARS)
+
 build_dir = Path("app") / "font"
 build_dir.mkdir(exist_ok=True)
 
 
 def render_font_ttb_ltr(ttf_path: Path, font_size: int):
     """
-    Each glyph as columns of bytes. The fonts are pixel fonts, drawn on a grid of whole pixels at font_size: at that
-    size, and without anti-aliasing (an image of mode "1"), every pixel comes out as it was drawn. Each glyph is as
-    wide as its advance, so the font's own spacing between letters is kept.
+    Each glyph as columns of bytes, and the glyphs' height in pixels. The fonts are pixel fonts, drawn on a grid of
+    whole pixels at font_size: at that size, and without anti-aliasing (an image of mode "1"), every pixel comes out
+    as it was drawn. Each glyph is as wide as its advance, so the font's own spacing between letters is kept. Rows
+    that no glyph inks, above and below (room the font keeps for accents), are left out, so text drawn at y has the
+    top of its tallest glyph at y.
     """
     font = ImageFont.truetype(ttf_path, font_size)
 
     ascent, descent = font.getmetrics()
-    rows = ascent + descent
-    rows_bytes = math.ceil(rows / 8)
+    cell = ascent + descent
 
-    font_table = {}
-
-    for ch in [chr(code) for code in range(FIRST_CHAR, LAST_CHAR + 1)] + list(EXTRA_CHARS):
+    images = {}
+    for ch in CHARACTERS:
         advance = font.getlength(ch)
         if advance != int(advance):
             raise ValueError(f"{ttf_path} at {font_size} px: {ch!r} is {advance} px wide, not whole pixels")
         cols = int(advance)
         left, top, right, bottom = font.getbbox(ch)
-        if left < 0 or top < 0 or right > cols or bottom > rows:
-            raise ValueError(f"{ttf_path} at {font_size} px: {ch!r} has ink outside its {cols} x {rows} px cell")
-
-        img = Image.new("1", (max(cols, 1), rows), 1)
+        if left < 0 or top < 0 or right > cols or bottom > cell:
+            raise ValueError(f"{ttf_path} at {font_size} px: {ch!r} has ink outside its {cols} x {cell} px cell")
+        img = Image.new("1", (max(cols, 1), cell), 1)
         ImageDraw.Draw(img).text((0, 0), ch, font=font, fill=0)
-        pixels = img.load()
+        images[ch] = (img.load(), cols)
 
+    inked = [y for pixels, cols in images.values() for x in range(cols) for y in range(cell) if pixels[x, y] == 0]
+    first, last = min(inked), max(inked)
+    rows = last - first + 1
+    rows_bytes = math.ceil(rows / 8)
+
+    font_table = {}
+    for ch, (pixels, cols) in images.items():
         glyph = []
         for x in range(cols):
             col_bytes = bytearray(rows_bytes).replace(b"\x00", b"\xff")
             for y in range(rows):
-                if pixels[x, y] == 0:
+                if pixels[x, first + y] == 0:
                     col_bytes[y // 8] &= ~(1 << (7 - y % 8))
             glyph.append(col_bytes)
-
         font_table[ch] = glyph
+
+    # The font's zero has a dot in it, which on the e-paper looks like an "8": draw the capital "O" in its place.
+    font_table["0"] = font_table["O"]
 
     # The digits are all one width, which leaves the "1" with blank columns before it and a gap in
     # "£12": give it no more than the "0" has.
@@ -75,20 +85,20 @@ def render_font_ttb_ltr(ttf_path: Path, font_size: int):
 
 def create_font_file(name, source_path, size):
     font_table, height_px, height_bytes = render_font_ttb_ltr(source_path, font_size=size)
-    create_packed_file(name, font_table, height_bytes)
+    create_packed_file(name, font_table, height_px, height_bytes)
 
 
-def create_packed_file(name, font_table, height_bytes):
+def create_packed_file(name, font_table, height_px, height_bytes):
     """
     A font as two bytes objects, which takes about 3 KB of the ESP32's RAM (a dict of lists takes about 35 KB).
 
-    ROWS: bytes per column. DATA: every glyph's columns one after another, top pixel in the most
-    significant bit, 0 = black. INDEX: where each glyph starts in DATA, counted in columns, two bytes each (low byte
-    first), in the order ASCII 32-126 then EXTRA_CHARS, with one more entry marking the end.
+    HEIGHT: the glyphs' height in pixels. ROWS: bytes per column. DATA: every glyph's columns one after another, top
+    pixel in the most significant bit, 0 = black. INDEX: where each glyph starts in DATA, counted in columns, two
+    bytes each (low byte first), in the order ASCII 32-126 then EXTRA_CHARS, with one more entry marking the end.
     """
     index = bytearray()
     data = bytearray()
-    for ch in [chr(code) for code in range(FIRST_CHAR, LAST_CHAR + 1)] + list(EXTRA_CHARS):
+    for ch in CHARACTERS:
         index += (len(data) // height_bytes).to_bytes(2, "little")
         for col in font_table[ch]:
             data += col
@@ -96,6 +106,7 @@ def create_packed_file(name, font_table, height_bytes):
 
     with (build_dir / f"packed_{name}.py").open("w") as f:
         print("# Generated by process_fonts.py", file=f)
+        print(f"HEIGHT = {height_px}", file=f)
         print(f"ROWS = {height_bytes}", file=f)
         print(f"INDEX = {bytes(index)!r}", file=f)
         print(f"DATA = {bytes(data)!r}", file=f)
@@ -107,10 +118,9 @@ def path_to_module_name(path: Path):
 
 if __name__ == "__main__":
     # The fonts the reader program draws with (app/screen.py): Pixel Operator (CC0, font/pixel-operator/LICENSE.txt),
-    # at 16 px, the size it is drawn for.
+    # each at the size it is drawn for. The screen draws some of them twice the size.
     manifest = [
         ("pixel-operator/PixelOperator-Bold.ttf", 16),
-        ("pixel-operator/PixelOperator.ttf", 16),
     ]
 
     for filename, size in manifest:
