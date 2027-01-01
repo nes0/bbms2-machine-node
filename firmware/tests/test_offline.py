@@ -45,7 +45,14 @@ class Clock:
 
 
 class FakeEpd:
-    async def display_async(self):
+    def __init__(self):
+        self.updates = []  # "keep" for keep_previous(), then "full" or "partial" for each update
+
+    async def keep_previous(self):
+        self.updates.append("keep")
+
+    async def display_async(self, partial=False):
+        self.updates.append("partial" if partial else "full")
         return True
 
 
@@ -522,6 +529,26 @@ class WithoutBbms(ReaderCase):
         self.run_for(300)
         self.assertEqual(len(self.bbms.events), offline.MAX_EVENTS)
         self.assertEqual(len({event["id"] for event in self.bbms.events}), offline.MAX_EVENTS)
+
+
+class SessionScreen(ReaderCase):
+    def test_the_time_moves_on_every_5_seconds_with_partial_updates(self):
+        updates = self.hw.epd.updates
+        del updates[:]  # the idle screen, at start-up
+        self.tap()
+        # The first heartbeat comes straight away, and the fake BBMS says a minute has gone by.
+        self.assertEqual(self.screen.view[:6], ("session", "", "Kim K.", "0:01:00", "£0.75", "£9.25"))
+        # In full from another screen, then the heartbeat's figures with a partial update.
+        self.assertEqual(updates, ["full", "keep", "partial"])
+        del updates[:]
+        self.run_for(5)
+        self.assertEqual(self.screen.view[3], "0:01:05")
+        self.run_for(25)
+        self.assertEqual(self.screen.view[3], "0:01:30")
+        self.assertEqual(self.screen.view[4:6], ("£0.75", "£9.25"))  # the minimum charge, counted in minutes
+        self.assertEqual(updates, ["keep", "partial"] * 6)
+        self.tap()  # the end: another screen, in full
+        self.assertEqual(updates[-1], "full")
 
 
 class SessionsBbmsStarted(ReaderCase):

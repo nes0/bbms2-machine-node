@@ -189,14 +189,17 @@ shows a different failure.
 
 The logic is the same. The differences come from the e-paper, which takes a few seconds to change:
 
-- The screen is redrawn only when what it shows changes. A session shows whole minutes, so it's redrawn once a
-  minute; the charge and balance move on with it.
+- The screen is redrawn only when what it shows changes. A session's time (h:mm:ss) moves on in steps of 5
+  seconds, so it's redrawn that often; the charge and balance move on once a minute, as BBMS counts them.
+- The session, live current and sounder-tuning screens change with the e-paper's partial update, which takes
+  about half a second and doesn't flash; every 30th update, and any change to another screen, is a full one,
+  which clears what partial updates leave behind.
 - A message stays for its time counted from when it has finished appearing.
 - There's no "Hello" after a tap: the session screen appears instead, after the first heartbeat.
 - A tap or press made while the reader is busy with an earlier one is dropped, not queued. "Busy" lasts until
   the screen has finished showing the answer, and a fob left on the reader has to be taken away for a second
   or two before it counts again.
-- While reporting live current, the reading on the screen changes at most every 5 seconds.
+- While reporting live current, the reading on the screen changes at most every 2 seconds.
 - If BBMS is away for long, meter readings it can't have seen are added together rather than queued one a
   minute, and one BBMS rejects as malformed (400) is dropped rather than retried for ever.
 - The first check-in to succeed is sent as `boot`, even if earlier tries failed; the QR code is asked for again

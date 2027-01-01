@@ -9,7 +9,7 @@
 # This is the fake reader on BBMS's /dev/fake-device/ page (static/access/fake_device.js) rewritten for
 # the real hardware, and it should stay in step with it. Where it differs, it's because of the e-paper,
 # which takes a few seconds to change and mustn't be changed too often:
-#   - the screen is redrawn only when what it shows changes, so a session shows whole minutes;
+#   - the screen is redrawn only when what it shows changes, so a session's time moves on in steps of 5 seconds;
 #   - a message stays up for its time counted from when it has finished appearing;
 #   - there's no "Hello" message after a tap: the session screen is the greeting.
 # And it does two things the fake doesn't: it updates its own firmware (main.py), and it carries on when
@@ -45,7 +45,12 @@ from version import VERSION
 METER_REPORT_MS = 60000
 CURRENT_REPORT_MS = 2000  # live current, while an admin chooses the threshold (BBMS spec 05 §5.4)
 SOUNDER_CALL_MS = 2000  # while an admin tunes the sounder (docs/sounder-tuning.md)
-CURRENT_DISPLAY_MS = 5000  # the e-paper takes a few seconds to change: show a new reading at most this often
+# The live screens (current and sounder) and the session screen change with partial updates, which are quicker
+# and don't flash, but leave a little of each frame behind: every this many, and whenever another screen comes, a
+# full update clears it.
+PARTIAL_UPDATES = 30
+SESSION_DISPLAY_S = 5  # the session screen's time moves on in steps of this many seconds
+CURRENT_DISPLAY_MS = 2000  # show a new reading (or sounder setting) at most this often
 MAX_CURRENT_SAMPLES = 60
 RETRY_MS = 15000
 QUICK_RETRIES = 4  # after this many check-ins have failed one after another, try only every PROBE_MS
@@ -206,6 +211,7 @@ class Reader:
         self.qr_settled = False  # BBMS has confirmed the QR code since start-up
         self.qr_version = 0
         self.shown = None  # the view on the screen now
+        self.partial_updates = 0  # partial updates since the last full one
 
     # ---- Talking to BBMS ----------------------------------------------------------------------
 
@@ -829,13 +835,16 @@ class Reader:
         self.message = [tuple(lines), seconds, None]
 
     def live_session(self):
-        """What the session screen shows between heartbeats: counted on locally, in whole minutes."""
+        """
+        What the session screen shows between heartbeats, counted on locally: the time in steps of
+        SESSION_DISPLAY_S seconds, and the charge, like BBMS's, in whole minutes.
+        """
         s = self.session
         elapsed = s.elapsed + (now_ms() - s.at_heartbeat) // 1000
-        elapsed -= elapsed % 60
+        minutes = elapsed - elapsed % 60
         minimum = ((self.machine or {}).get("minimum_minutes") or 15) * 60
-        fee = 0 if s.reason else (s.rate * max(elapsed, minimum) + 1800) // 3600
-        return elapsed, fee, s.balance + s.fee - fee
+        fee = 0 if s.reason else (s.rate * max(minutes, minimum) + 1800) // 3600
+        return elapsed - elapsed % SESSION_DISPLAY_S, fee, s.balance + s.fee - fee
 
     def view(self):
         """The screen as it should be now, as a tuple for screen.render()."""
@@ -869,8 +878,7 @@ class Reader:
         if self.session:
             s = self.session
             elapsed, fee, balance = self.live_session()
-            hours, minutes = elapsed // 3600, elapsed % 3600 // 60
-            time = "%d h %02d min" % (hours, minutes) if hours else "%d min" % minutes
+            time = duration(elapsed)
             if s.offline:
                 # BBMS works out the charge when it hears of the session: what's shown is a guide.
                 charge = "About " + pounds(fee) if s.rate else "Free to use"
@@ -911,9 +919,21 @@ class Reader:
         view = self.view()
         message = self.message
         if view != self.shown:
+            epd = self.hw.epd
+            partial = (
+                self.shown is not None
+                and view[0] in ("current", "sounder", "session")
+                and self.shown[0] == view[0]
+                and self.partial_updates < PARTIAL_UPDATES
+            )
+            if partial:
+                await epd.keep_previous()  # before render() draws over what the panel shows
             self.screen.render(view, self.qr)
-            if not await self.hw.epd.display_async():
+            if not await epd.display_async(partial):
                 log("the display didn't finish updating")
+                self.partial_updates = PARTIAL_UPDATES  # what's on the panel is in doubt: a full update next
+            else:
+                self.partial_updates = self.partial_updates + 1 if partial else 0
             self.shown = view
         if message and message[2] is None:
             message[2] = now_ms() + message[1] * 1000  # its time starts once it can be read

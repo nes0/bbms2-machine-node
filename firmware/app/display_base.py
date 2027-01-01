@@ -53,7 +53,10 @@ class EPD:
     def display(self):
         pass
 
-    async def display_async(self):
+    async def keep_previous(self):
+        """Before drawing a frame to show with a partial update: see epaper213.py."""
+
+    async def display_async(self, partial=False):
         """Like display(), but other tasks carry on while the panel updates. False if it didn't finish."""
         self.display()
         return True
